@@ -1,0 +1,80 @@
+{
+  "faqCategories": [
+    {
+      "id": "licencing",
+      "name": "Licensing & K53 Regulations",
+      "items": [
+        {
+          "question": "What is the difference between Code 8, Code 10, and Code 14?",
+          "answer": "Code 8 (Class B/EB) authorizes light motor vehicles up to 3,500 kg (cars, bakkies, small SUVs). Code 10 (Class C1) authorizes rigid heavy vehicles between 3,500 kg and 16,000 kg (delivery trucks, small buses). Code 14 (Class EC) authorizes heavy articulated combinations exceeding 16,000 kg with trailers over 750 kg (semi-trucks and super-links). In South Africa, holding a higher licence code permits you to operate vehicles in the lower classes."
+        },
+        {
+          "question": "What documents do I need before I can start lessons?",
+          "answer": "You need a valid South African Identity Document (or valid passport with traffic register number) and an official, valid Learner's Licence for the corresponding vehicle category (Code 2 for light motor vehicles, Code 3 for commercial/heavy vehicles)."
+        },
+        {
+          "question": "What is the minimum age to obtain each licence code?",
+          "answer": "For Code 8 (light motor vehicles), the minimum age is 18 (learners permit can be written at 17). For Code 10 and Code 14 commercial categories, the minimum age is 18 years old with a valid Code 3 learner's licence."
+        }
+      ]
+    },
+    {
+      "id": "academy",
+      "name": "AAJ Driving Academy & Lessons",
+      "items": [
+        {
+          "question": "Where do lessons take place in Paarl?",
+          "answer": "Practical yard training (incline starts, alley docking, parallel parking) takes place at our dedicated K53 training grounds in Paarl. Road lessons operate across Paarl, Mbekweni, and Wellington traffic routes, specifically covering DLTC test routes."
+        },
+        {
+          "question": "How many Code 10 trucks does AAJ Transport have available?",
+          "answer": "We have 4 dedicated Code 10 commercial trucks in our Paarl fleet. This ensures that commercial students do not face long waiting lists and can train on reliable, well-maintained vehicles."
+        },
+        {
+          "question": "Can I hire an AAJ vehicle for my official driving test?",
+          "answer": "Yes. We offer test-day vehicle hire for Code 8 cars, Code 10 trucks, and our Code 14 articulated truck. This includes an instructor warm-up session on the morning of your test and vehicle escort to the testing station."
+        },
+        {
+          "question": "What happens if it rains on the day of my lesson?",
+          "answer": "Unless extreme severe weather warnings are issued by municipal authorities, lessons continue as scheduled. Learning to navigate wet road surfaces, use wipers, and maintain extended following distances is an essential part of defensive driving."
+        }
+      ]
+    },
+    {
+      "id": "school-transport",
+      "name": "AAJ School Transport",
+      "items": [
+        {
+          "question": "Which schools in Paarl do you service?",
+          "answer": "We service major primary and secondary schools in the Paarl and Wellington vicinity. When you submit a Parent Enquiry Form, our coordinator evaluates your residential address and school bell times to confirm route capacity."
+        },
+        {
+          "question": "What safety measures are in place for passenger minibuses?",
+          "answer": "All passenger minibuses are equipped with individual 3-point seatbelts, speed governors, onboard tracking, a compliant fire extinguisher, and a first-aid kit. Drivers hold valid PrDP certifications and undergo annual medical and background vetting."
+        },
+        {
+          "question": "How do monthly school transport fees work?",
+          "answer": "School transport is billed as a flat monthly subscription covering school term days. Fees are calculated based on one-way or two-way shuttle needs and pickup suburb distance. Detailed quotations are provided upon route enquiry."
+        }
+      ]
+    },
+    {
+      "id": "payments",
+      "name": "Bookings & Payment Policies",
+      "items": [
+        {
+          "question": "How does the online booking demonstration work?",
+          "answer": "This website features an interactive 7-step booking demonstration. It allows you to select your licence category, preferred package, date, and time slot, and produces an instant demonstration booking voucher. In this Phase 1 demonstration, no live funds are charged and no actual booking is transmitted to traffic departments."
+        },
+        {
+          "question": "What payment methods will AAJ Transport accept?",
+          "answer": "AAJ Transport accepts Electronic Funds Transfer (EFT), direct bank deposits, and cash payments at our Paarl office. Card and instant online payments will be introduced in future platform phases."
+        },
+        {
+          "question": "Can I pay for lesson packages in instalments?",
+          "answer": "Yes. For our 10-lesson and commercial master packages, we offer split payment terms (e.g. 50% deposit prior to lesson 1, and the balance prior to lesson 6). Contact our office for details."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142B45"/>
+      <stop offset="100%" stop-color="#0c1a2b"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfc285"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
+    </linearGradient>
+    <linearGradient id="truckBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F6F7"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Card Canvas -->
+  <rect width="600" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect x="20" y="20" width="560" height="320" rx="12" fill="none" stroke="#C6A15B" stroke-width="1.5" stroke-opacity="0.3"/>
+  <circle cx="530" cy="70" r="120" fill="#C6A15B" fill-opacity="0.05"/>
+  
+  <!-- Badge -->
+  <g transform="translate(40, 42)">
+    <rect width="180" height="28" rx="6" fill="#C6A15B" fill-opacity="0.2"/>
+    <text x="14" y="19" font-family="'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#C6A15B" letter-spacing="1">CODE 10 • TRUCK 1 OF 4</text>
+  </g>
+  <text x="40" y="96" font-family="'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#F5F6F7">C1 Commercial Drop-Side</text>
+  <text x="40" y="118" font-family="'Segoe UI', Roboto, sans-serif" font-size="13" fill="#C6A15B">Rigid Medium-Duty Training Unit • Dual Observation</text>
+
+  <!-- Truck Illustration -->
+  <g id="truck-graphic" transform="translate(50, 105)">
+    <!-- Road Surface -->
+    <line x1="0" y1="180" x2="500" y2="180" stroke="#303B46" stroke-width="4"/>
+    <line x1="30" y1="190" x2="470" y2="190" stroke="#C6A15B" stroke-width="2" stroke-dasharray="24 16" stroke-opacity="0.4"/>
+    
+    <!-- Chassis / Undercarriage -->
+    <rect x="60" y="148" width="380" height="14" rx="3" fill="#303B46"/>
+    <rect x="180" y="135" width="40" height="20" rx="2" fill="#52606d"/> <!-- Fuel Tank -->
+    <rect x="240" y="142" width="25" height="12" rx="6" fill="#C6A15B"/> <!-- Air Tank -->
+
+    <!-- Cargo Drop-side Bed -->
+    <rect x="175" y="75" width="265" height="72" rx="4" fill="url(#truckBody)"/>
+    <rect x="175" y="75" width="265" height="18" fill="#142B45"/>
+    <line x1="260" y1="75" x2="260" y2="147" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="350" y1="75" x2="350" y2="147" stroke="#CBD5E1" stroke-width="2"/>
+    <rect x="175" y="140" width="265" height="7" fill="#C6A15B"/>
+    <!-- AAJ Brand on Cargo Bed -->
+    <text x="210" y="118" font-family="'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="900" fill="#142B45" letter-spacing="2">AAJ TRANSPORT</text>
+    <text x="212" y="132" font-family="'Segoe UI', Roboto, sans-serif" font-size="9" font-weight="700" fill="#303B46" letter-spacing="1">DRIVING ACADEMY • PAARL</text>
+
+    <!-- Truck Cab -->
+    <path d="M 65 148 L 65 92 Q 65 65 90 65 L 140 65 Q 165 65 168 85 L 170 148 Z" fill="url(#truckBody)"/>
+    <!-- Cab Trim & Navy Stripe -->
+    <path d="M 65 125 L 170 125 L 170 137 L 65 137 Z" fill="#142B45"/>
+    <rect x="65" y="137" width="105" height="4" fill="#C6A15B"/>
+    
+    <!-- Windshield & Side Window -->
+    <path d="M 72 92 L 120 72 Q 130 69 135 72 L 142 98 L 72 98 Z" fill="#142B45" fill-opacity="0.85"/>
+    <rect x="145" y="74" width="20" height="24" rx="2" fill="#142B45" fill-opacity="0.85"/>
+    
+    <!-- Spotter / Instructor Side Mirror -->
+    <rect x="52" y="78" width="8" height="24" rx="2" fill="#303B46"/>
+    <line x1="60" y1="84" x2="72" y2="84" stroke="#303B46" stroke-width="2"/>
+    <line x1="60" y1="96" x2="72" y2="96" stroke="#303B46" stroke-width="2"/>
+
+    <!-- Headlight & Bumper -->
+    <rect x="58" y="138" width="7" height="10" rx="2" fill="#dfc285"/>
+    <rect x="55" y="148" width="22" height="12" rx="3" fill="#303B46"/>
+
+    <!-- Wheels (Front & Rear Duals) -->
+    <!-- Front Wheel -->
+    <g transform="translate(110, 160)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/>
+      <circle cx="0" cy="0" r="16" fill="#718096"/>
+      <circle cx="0" cy="0" r="8" fill="#142B45"/>
+      <circle cx="0" cy="0" r="4" fill="#C6A15B"/>
+    </g>
+    <!-- Rear Dual Wheel Set 1 -->
+    <g transform="translate(365, 160)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/>
+      <circle cx="0" cy="0" r="16" fill="#718096"/>
+      <circle cx="0" cy="0" r="8" fill="#142B45"/>
+      <circle cx="0" cy="0" r="4" fill="#C6A15B"/>
+    </g>
+    <!-- Rear Dual Wheel Set 2 -->
+    <g transform="translate(415, 160)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/>
+      <circle cx="0" cy="0" r="16" fill="#718096"/>
+      <circle cx="0" cy="0" r="8" fill="#142B45"/>
+      <circle cx="0" cy="0" r="4" fill="#C6A15B"/>
+    </g>
+  </g>
+</svg>

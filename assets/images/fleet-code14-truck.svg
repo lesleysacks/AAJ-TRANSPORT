@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142B45"/>
+      <stop offset="100%" stop-color="#0a1523"/>
+    </linearGradient>
+    <linearGradient id="gold14" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dfc285"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
+    </linearGradient>
+    <linearGradient id="trailerBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgGrad14)"/>
+  <rect x="20" y="20" width="560" height="320" rx="12" fill="none" stroke="#C6A15B" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="520" cy="80" r="130" fill="#C6A15B" fill-opacity="0.06"/>
+  
+  <!-- Header Badge -->
+  <g transform="translate(40, 38)">
+    <rect width="210" height="28" rx="6" fill="#C6A15B" fill-opacity="0.25"/>
+    <text x="14" y="19" font-family="'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#C6A15B" letter-spacing="1">CODE 14 • HEAVY ARTICULATED</text>
+  </g>
+  <text x="40" y="92" font-family="'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#F5F6F7">Class EC Articulated Tractor & Trailer</text>
+  <text x="40" y="114" font-family="'Segoe UI', Roboto, sans-serif" font-size="13" fill="#C6A15B">Heavy Vehicle Masterclass • Confirmed AAJ Fleet Asset (1 in Fleet)</text>
+
+  <!-- Illustration Group -->
+  <g transform="translate(30, 95)">
+    <!-- Road Line -->
+    <line x1="0" y1="190" x2="540" y2="190" stroke="#303B46" stroke-width="4"/>
+    <line x1="20" y1="200" x2="520" y2="200" stroke="#C6A15B" stroke-width="2" stroke-dasharray="24 16" stroke-opacity="0.4"/>
+
+    <!-- Semi-Trailer Body -->
+    <rect x="180" y="55" width="340" height="100" rx="5" fill="url(#trailerBody)"/>
+    <!-- Trailer Top & Bottom Stripes -->
+    <rect x="180" y="55" width="340" height="20" fill="#142B45"/>
+    <rect x="180" y="145" width="340" height="10" fill="#C6A15B"/>
+    
+    <!-- Branding on Semi-Trailer -->
+    <text x="210" y="105" font-family="'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="900" fill="#142B45" letter-spacing="3">AAJ TRANSPORT</text>
+    <text x="212" y="125" font-family="'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#303B46" letter-spacing="2">HEAVY ARTICULATED TRAINING • PAARL</text>
+    
+    <!-- Trailer Chassis & Landing Gear -->
+    <rect x="180" y="155" width="340" height="12" rx="2" fill="#303B46"/>
+    <!-- Landing Gear (Coupling Retracted) -->
+    <rect x="235" y="155" width="10" height="22" fill="#4A5568"/>
+    <rect x="230" y="174" width="20" height="4" fill="#718096"/>
+
+    <!-- 5th Wheel Coupling Zone -->
+    <rect x="150" y="152" width="35" height="12" rx="3" fill="#C6A15B"/>
+    <!-- Suzi Coils (Air Brakes Hoses) -->
+    <path d="M 140 130 Q 155 125 150 140 Q 165 135 160 150 Q 175 145 178 155" fill="none" stroke="#E53E3E" stroke-width="2.5"/>
+    <path d="M 142 134 Q 157 129 152 144 Q 167 139 162 154 Q 177 149 180 158" fill="none" stroke="#3182CE" stroke-width="2.5"/>
+
+    <!-- Heavy Tractor Cab (Cab-Over or Semi) -->
+    <!-- Tractor Chassis -->
+    <rect x="25" y="160" width="160" height="12" rx="2" fill="#303B46"/>
+    <rect x="105" y="152" width="45" height="16" rx="3" fill="#4A5568"/> <!-- Fuel Tank -->
+
+    <!-- Cab Body -->
+    <path d="M 28 160 L 28 85 Q 28 55 58 55 L 125 55 Q 140 55 142 75 L 142 160 Z" fill="url(#trailerBody)"/>
+    <!-- Cab Navy & Gold Livery -->
+    <path d="M 28 128 L 142 128 L 142 144 L 28 144 Z" fill="#142B45"/>
+    <rect x="28" y="144" width="114" height="5" fill="#C6A15B"/>
+    
+    <!-- Cab Windshield & Aerodynamic Roof -->
+    <path d="M 36 82 L 80 62 Q 95 60 102 62 L 108 88 L 36 88 Z" fill="#142B45" fill-opacity="0.9"/>
+    <rect x="112" y="64" width="24" height="26" rx="2" fill="#142B45" fill-opacity="0.9"/>
+    <!-- Roof Deflector -->
+    <path d="M 38 55 L 135 48 L 140 55 Z" fill="#142B45"/>
+    
+    <!-- Side Spotter Mirrors -->
+    <rect x="18" y="70" width="8" height="28" rx="2" fill="#303B46"/>
+    <line x1="26" y1="78" x2="38" y2="78" stroke="#303B46" stroke-width="2"/>
+    <line x1="26" y1="92" x2="38" y2="92" stroke="#303B46" stroke-width="2"/>
+    <!-- Vertical Exhaust Stack -->
+    <rect x="138" y="32" width="6" height="50" rx="3" fill="#A0AEC0"/>
+
+    <!-- Tractor Front Wheel -->
+    <g transform="translate(68, 172)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/><circle cx="0" cy="0" r="16" fill="#718096"/><circle cx="0" cy="0" r="8" fill="#142B45"/><circle cx="0" cy="0" r="4" fill="#C6A15B"/>
+    </g>
+    <!-- Tractor Rear Drive Axle -->
+    <g transform="translate(155, 172)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/><circle cx="0" cy="0" r="16" fill="#718096"/><circle cx="0" cy="0" r="8" fill="#142B45"/><circle cx="0" cy="0" r="4" fill="#C6A15B"/>
+    </g>
+
+    <!-- Trailer Dual Axle Bogie -->
+    <g transform="translate(425, 172)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/><circle cx="0" cy="0" r="16" fill="#718096"/><circle cx="0" cy="0" r="8" fill="#142B45"/><circle cx="0" cy="0" r="4" fill="#C6A15B"/>
+    </g>
+    <g transform="translate(485, 172)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/><circle cx="0" cy="0" r="16" fill="#718096"/><circle cx="0" cy="0" r="8" fill="#142B45"/><circle cx="0" cy="0" r="4" fill="#C6A15B"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,231 @@
+{
+  "services": [
+    {
+      "id": "code-8",
+      "code": "Code 8 (Class B / EB)",
+      "name": "Light Motor Vehicles",
+      "subtitle": "Comprehensive Manual & Automatic Driver Training",
+      "badge": "Personal & Commercial Licence",
+      "slug": "code-8",
+      "heroHeading": "Master the Road with Code 8 Driver Training",
+      "heroSummary": "Structured, patient, and K53-certified driving instruction for first-time drivers and learners seeking their standard South African driver's licence in Paarl.",
+      "description": "Code 8 training covers light motor vehicles weighing under 3,500 kg. At AAJ Transport, we provide dual-control vehicles, calm professional instructors, and methodical yard and road training to build safety and confidence.",
+      "vehicleType": "Modern dual-control hatchbacks and sedans (Manual & Automatic options available)",
+      "minAge": "18 years old (Valid Code 2/3 Learner's Licence required)",
+      "expectations": [
+        "Full pre-trip inspection routine (interior and exterior K53 checklist)",
+        "Precision yard maneuvers: parallel parking, 3-point turns, and 45°/90° alley docking",
+        "Mastery of smooth clutch control and incline hill-starts without roll-back",
+        "Defensive driving strategies in Paarl urban traffic, roundabouts, and regional highways",
+        "Simulated mock test under official traffic department conditions"
+      ],
+      "benefits": [
+        "Dual-control training cars for maximum learner safety",
+        "Patient, certified instructors with deep knowledge of Paarl test routes",
+        "Flexible pickup points in Paarl, Mbekweni, and Wellington",
+        "High first-time pass rate with structured progress tracking"
+      ],
+      "lessonOptions": [
+        {
+          "name": "Single Hourly Lesson",
+          "description": "Ideal for targeted maneuver practice or skills refresher.",
+          "sampleRate": "Sample: R250 – R300 / hr (Contact for confirmed rates)"
+        },
+        {
+          "name": "5-Lesson Core Skills Pack",
+          "description": "Focuses on yard maneuvers and clutch balance mastery.",
+          "sampleRate": "Sample: R1,250 package estimate"
+        },
+        {
+          "name": "10-Lesson Test Readiness Package",
+          "description": "Complete yard + road curriculum plus test-day vehicle hire option.",
+          "sampleRate": "Sample: R2,400 package estimate"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need a learner's licence before booking lessons?",
+          "answer": "Yes. South African road regulations require a valid Code 2 (or higher) learner's licence before conducting driving lessons on public roads."
+        },
+        {
+          "question": "Can I learn in an automatic vehicle?",
+          "answer": "Yes. We offer both manual and automatic options. Please note that passing in an automatic car restricts your licence to automatic light vehicles."
+        },
+        {
+          "question": "Do you provide car hire for the official driving test?",
+          "answer": "Yes. Our vehicles can be reserved for your scheduled appointment at the Paarl or surrounding DLTC testing centres."
+        }
+      ]
+    },
+    {
+      "id": "code-10",
+      "code": "Code 10 (Class C1)",
+      "name": "Medium Motor Vehicles",
+      "subtitle": "Professional Heavy-Duty Training up to 16,000 kg GVM",
+      "badge": "Commercial Driver Foundation",
+      "slug": "code-10",
+      "heroHeading": "Launch Your Commercial Career with Code 10",
+      "heroSummary": "Learn on our dedicated fleet of 4 Code 10 trucks in Paarl. Ideal for logistics, supply chain, delivery, and municipal transport employment.",
+      "description": "Code 10 (Class C1) authorizes drivers to operate rigid commercial vehicles between 3,500 kg and 16,000 kg Gross Vehicle Mass (GVM). Our comprehensive program emphasizes air-brake systems, heavy vehicle road positioning, and heavy-rig yard tests.",
+      "vehicleType": "Dedicated commercial drop-side rigid trucks (Fleet of 4 vehicles in Paarl)",
+      "minAge": "18 years old (Valid Code 3 Learner's Licence required)",
+      "expectations": [
+        "Commercial vehicle walk-around and air-brake pressure build-up checks",
+        "K53 heavy vehicle yard test: Left-side alley docking, straight reverse, and incline pull-away",
+        "Gearbox management, torque control, and engine braking on heavy grades",
+        "Clearance navigation, mirror scanning routines, and blind spot surveillance",
+        "Load stability awareness and safe following distances for commercial transit"
+      ],
+      "benefits": [
+        "Train on our 4 dedicated Code 10 fleet trucks maintained to rigorous safety standards",
+        "Instructors with extensive commercial and freight driving credentials",
+        "Full test vehicle hire with warm-up run on the morning of your DLTC test",
+        "Strong foundation for logistics careers across the Western Cape winelands and beyond"
+      ],
+      "lessonOptions": [
+        {
+          "name": "Single Hourly Truck Session",
+          "description": "Intensive yard docking or heavy-vehicle road navigation practice.",
+          "sampleRate": "Sample: R350 – R400 / hr (Contact for confirmed rates)"
+        },
+        {
+          "name": "6-Lesson Yard & Air-Brakes Pack",
+          "description": "Specialized alley docking, reverse parking, and pre-trip protocol.",
+          "sampleRate": "Sample: R2,100 package estimate"
+        },
+        {
+          "name": "12-Lesson Commercial Master Pack",
+          "description": "Full yard, road, and test-day truck rental with instructor escort.",
+          "sampleRate": "Sample: R4,200 package estimate"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I drive a light motor vehicle (Code 8) with a Code 10 licence?",
+          "answer": "Yes. In South Africa, obtaining a Code 10 licence automatically covers you to operate standard Code 8 light motor vehicles (manual and automatic)."
+        },
+        {
+          "question": "How many Code 10 trucks does AAJ operate?",
+          "answer": "AAJ Transport has 4 dedicated Code 10 commercial trucks in its Paarl training fleet, ensuring high vehicle availability and flexible booking schedules."
+        },
+        {
+          "question": "Do you help with PrDP (Professional Driving Permit) preparation?",
+          "answer": "Yes. We advise commercial candidates on the PrDP application requirements (medical fitness, police clearance) once they pass their Code 10 test."
+        }
+      ]
+    },
+    {
+      "id": "code-14",
+      "code": "Code 14 (Class EC)",
+      "name": "Heavy Articulated Vehicles",
+      "subtitle": "Masterclass Heavy Articulated Combination Training",
+      "badge": "Top Heavy Transport Qualification",
+      "slug": "code-14",
+      "heroHeading": "Heavy Articulated Dominance: Code 14 Training",
+      "heroSummary": "Operate heavy combination articulated trucks with semi-trailers. The highest echelon of commercial driver qualification in South Africa.",
+      "description": "Code 14 (Class EC) qualifies you to pilot articulated trucks, super-links, and heavy tractor-trailer combinations exceeding 16,000 kg GVM with trailers over 750 kg. AAJ Transport provides hands-on training with an actual heavy articulated truck right here in Paarl.",
+      "vehicleType": "Heavy commercial tractor-unit with full semi-trailer (1 confirmed truck in fleet)",
+      "minAge": "18 years old (Valid Code 3 Learner's Licence required)",
+      "expectations": [
+        "Comprehensive tractor and trailer coupling / uncoupling procedures",
+        "Air brake bleeding, suzi coil inspections, and 5th-wheel locking verification",
+        "Mastering the jackknife hazard: Articulated reverse alley docking and straight reverse",
+        "Wide-turn management, tail swing radius, and heavy vehicle space cushion control",
+        "Long-haul defensive driving on national routes (N1 / R45) and mountain pass safety"
+      ],
+      "benefits": [
+        "Hands-on practice in an actual articulated combination truck",
+        "Expert heavy-haul instructors with decades of long-distance freight experience",
+        "Prepares candidates for high-paying heavy logistics, mining, and agricultural careers",
+        "Complete test-day logistics handling at approved Western Cape testing stations"
+      ],
+      "lessonOptions": [
+        {
+          "name": "Single Heavy Combination Hour",
+          "description": "Advanced coupling, trailer alignment, or reverse maneuvering practice.",
+          "sampleRate": "Sample: R500 – R600 / hr (Contact for confirmed rates)"
+        },
+        {
+          "name": "8-Lesson Articulated Core Pack",
+          "description": "Intensive alley-docking, tractor-trailer dynamics, and K53 yard standards.",
+          "sampleRate": "Sample: R4,400 package estimate"
+        },
+        {
+          "name": "Full Heavy Articulated Package",
+          "description": "Comprehensive road + yard + test-truck booking for test appointment.",
+          "sampleRate": "Sample: R7,500 package estimate"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can I jump directly to Code 14 without having Code 10?",
+          "answer": "Yes. If you obtain a Code 3 Learner's Licence, you can test directly for Code 14 in South Africa. A Code 14 licence covers Code 10 and Code 8 vehicles."
+        },
+        {
+          "question": "How challenging is the Code 14 yard test?",
+          "answer": "Articulated reverse docking requires precision and counter-intuitive steering. Our instructors break the maneuver down systematically with landmark points and continuous guidance."
+        },
+        {
+          "question": "Is the truck provided on the test day?",
+          "answer": "Yes. Our Code 14 test package includes vehicle rental and certified instructor support at the testing centre."
+        }
+      ]
+    },
+    {
+      "id": "school-transport",
+      "code": "AAJ School Transport",
+      "name": "Safe Learner Shuttle Services",
+      "subtitle": "Punctual, Supervised, and Trusted Student Commutes in Paarl",
+      "badge": "Secondary Division",
+      "slug": "school-transport",
+      "heroHeading": "Safe & Reliable School Transport in Paarl",
+      "heroSummary": "Providing parents with absolute peace of mind through dedicated, vetted, and punctual student shuttle services across the greater Paarl area.",
+      "description": "AAJ School Transport is our specialized passenger transport division. Operating compliant, well-maintained passenger minibuses with PrDP-licensed drivers, we ensure scholars travel safely between home and leading schools in Paarl, Mbekweni, and Wellington.",
+      "vehicleType": "Dedicated passenger minibuses equipped with individual seatbelts and first-aid kits",
+      "minAge": "Pre-primary to Grade 12 scholars",
+      "expectations": [
+        "Consistent, punctual morning pickup and afternoon return times",
+        "Strict passenger manifest and adult driver/supervisor attendance",
+        "Regular vehicle maintenance inspections and strict speed governor adherence",
+        "Direct communication channel with parents regarding route updates"
+      ],
+      "benefits": [
+        "Drivers hold valid Professional Driving Permits (PrDP) and clear criminal records",
+        "Seatbelts for every passenger and compliant emergency safety equipment",
+        "Routes designed around primary and high school bell schedules",
+        "Monthly fee structures with flexible one-way or return options"
+      ],
+      "lessonOptions": [
+        {
+          "name": "Return Monthly Shuttle",
+          "description": "Daily morning pickup from home and afternoon return after school.",
+          "sampleRate": "Sample: R850 – R1,200 / month depending on distance (Quotation required)"
+        },
+        {
+          "name": "One-Way Morning / Afternoon Shuttle",
+          "description": "Ideal for families needing single-direction assistance.",
+          "sampleRate": "Sample: R550 – R750 / month (Quotation required)"
+        },
+        {
+          "name": "Extramural / Sports Charter",
+          "description": "Custom transport for late school sports and academic activities.",
+          "sampleRate": "Custom quotation on request"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which schools do you currently service?",
+          "answer": "We cover prominent schools across Paarl and Wellington including Paarl Boys' High, Paarl Gimnasium, La Rochelle, Mbekweni Primary, and nearby institutions. Contact us for specific route availability."
+        },
+        {
+          "question": "Are your drivers vetted?",
+          "answer": "Yes. Every driver undergoes thorough criminal background checks, holds a valid PrDP licence, and is trained in passenger care and emergency response."
+        },
+        {
+          "question": "How do I enroll my child?",
+          "answer": "Submit our online Parent Enquiry Form. Our team will verify your home suburb, school schedule, and seat capacity before providing a formal quotation and agreement."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+/* ==========================================================================
+   AAJ TRANSPORT — RESPONSIVE & MOBILE-FIRST STYLES
+   Mobile Drawer, Breakpoints, Table Scrolls, Touch Targets
+   ========================================================================== */
+
+/* Mobile Drawer Navigation */
+.mobile-nav-drawer {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 82%;
+  max-width: 380px;
+  height: 100vh;
+  background-color: var(--white-pure);
+  box-shadow: var(--shadow-xl);
+  z-index: 2500;
+  transition: right var(--transition-smooth);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.mobile-nav-drawer.active {
+  right: 0;
+}
+
+.mobile-nav-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(10, 24, 40, 0.6);
+  backdrop-filter: blur(3px);
+  z-index: 2400;
+  opacity: 0;
+  visibility: hidden;
+  transition: all var(--transition-normal);
+}
+
+.mobile-nav-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobile-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--neutral-200);
+  margin-bottom: 1.5rem;
+}
+
+.mobile-drawer-close {
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  color: var(--navy);
+  cursor: pointer;
+  line-height: 1;
+  padding: 0.25rem;
+}
+
+.mobile-nav-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mobile-nav-item {
+  width: 100%;
+}
+
+.mobile-nav-links a {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--navy);
+  padding: 0.65rem 0.75rem;
+  display: block;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.mobile-nav-links a:hover, .mobile-nav-links a.active {
+  background-color: var(--gold-tint);
+  color: var(--gold-dark);
+}
+
+/* Accordion in Mobile Drawer */
+.mobile-accordion-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mobile-parent-link {
+  flex: 1;
+}
+
+.accordion-expand-btn {
+  background: transparent;
+  border: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--navy);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.accordion-expand-btn:hover {
+  background-color: var(--neutral-100);
+}
+
+.accordion-arrow-icon {
+  width: 18px;
+  height: 18px;
+  transition: transform var(--transition-fast);
+}
+
+.mobile-nav-item.expanded .accordion-arrow-icon {
+  transform: rotate(180deg);
+}
+
+.mobile-submenu {
+  list-style: none;
+  padding-left: 1rem;
+  margin-top: 0.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-left: 2px solid var(--gold);
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobile-submenu li a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--charcoal);
+  padding: 0.45rem 0.75rem;
+}
+
+.mobile-submenu li a:hover, .mobile-submenu li a.active {
+  background-color: var(--gold-tint);
+  color: var(--gold-dark);
+  font-weight: 700;
+}
+
+.mobile-drawer-footer {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.mobile-drawer-actions-grid {
+  display: flex;
+  gap: 0.65rem;
+}
+
+.mobile-dash-link {
+  display: block;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--navy);
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--neutral-100);
+  transition: background-color var(--transition-fast);
+}
+
+.mobile-dash-link:hover {
+  background-color: var(--gold-tint);
+  color: var(--gold-dark);
+}
+
+/* Responsive Table Wrapper */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--neutral-200);
+  background-color: var(--white-pure);
+}
+
+/* --------------------------------------------------------------------------
+   Breakpoints
+   -------------------------------------------------------------------------- */
+
+/* Tablet & Smaller Desktops (Max 1024px) */
+@media (max-width: 1024px) {
+  :root {
+    --header-height: 70px;
+  }
+
+  /* Show mobile hamburger navigation for clean tablet & mobile UX */
+  .nav-menu, .header-actions {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: flex;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+}
+
+/* Tablets and Mobile Devices (Max 768px) */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .section {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .section-header h2 {
+    font-size: 1.85rem;
+  }
+
+  .hero {
+    padding: 4rem 0 5rem 0;
+  }
+
+  .hero h1 {
+    font-size: 2.15rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .modal-dialog {
+    margin: 1rem;
+    max-height: 85vh;
+  }
+
+  .modal-header, .modal-body, .modal-footer {
+    padding: 1.25rem;
+  }
+
+  /* Booking Wizard Responsive Stepper */
+  .wizard-steps-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 0.75rem;
+    gap: 0.5rem;
+  }
+
+  .wizard-step-indicator {
+    min-width: 130px;
+  }
+
+  .filter-tabs {
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Small Mobile Phones (Max 480px) */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.85rem;
+  }
+
+  .brand-name {
+    font-size: 1.15rem;
+  }
+
+  .brand-logo-img {
+    height: 42px;
+  }
+
+  .btn {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.875rem;
+  }
+}

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | AAJ Transport Paarl | Driving Academy & Shuttles</title>
+  <meta name="description" content="Contact AAJ Transport in Paarl, Western Cape. Call, WhatsApp, email, or visit our training grounds. Driving lessons and school transport enquiries.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+  
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="site-header-placeholder"></div>
+
+  <main>
+    <!-- Header -->
+    <section class="section section-navy" style="padding-top:4rem; padding-bottom:4rem;">
+      <div class="container container-wide">
+        <span class="badge badge-gold" style="margin-bottom:1rem;">GET IN TOUCH</span>
+        <h1 style="color:var(--white); font-size:2.85rem; margin-bottom:1rem;">Contact AAJ Transport</h1>
+        <p style="font-size:1.15rem; max-width:760px; color:var(--neutral-200); margin-bottom:1.5rem;">
+          We are based in Paarl, Western Cape, serving the greater Drakenstein municipal area. Connect with our team for lesson bookings, commercial fleet consultations, or school shuttle routes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Channels & Information Grid -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid grid-3" style="margin-bottom:3.5rem;">
+          <!-- Phone Card -->
+          <div style="background:var(--white-pure); padding:2rem; border-radius:var(--radius-lg); border:1px solid var(--neutral-200); text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom:0.75rem;">📞</div>
+            <h4>Telephone Enquiries</h4>
+            <p style="font-size:0.875rem; color:var(--charcoal-muted); margin-bottom:1rem;">Office landline & dispatch support</p>
+            <div style="font-size:1.1rem; font-weight:700; color:var(--navy); margin-bottom:0.5rem;" id="contact-phone-display" data-biz="phone">+27 21 872 0000 (To be confirmed)</div>
+            <span class="badge badge-warning" style="font-size:0.7rem;">Direct Line</span>
+            <div style="margin-top:1.25rem;">
+              <a href="tel:+27218720000" id="contact-phone-link" data-biz-link="phone" class="btn btn-outline-navy btn-sm btn-block">Call Office</a>
+            </div>
+          </div>
+
+          <!-- WhatsApp Card -->
+          <div style="background:var(--white-pure); padding:2rem; border-radius:var(--radius-lg); border:1px solid var(--neutral-200); text-align:center; border-top:4px solid #25D366;" id="whatsapp">
+            <div style="font-size:2.5rem; margin-bottom:0.75rem;">💬</div>
+            <h4>WhatsApp Instant Chat</h4>
+            <p style="font-size:0.875rem; color:var(--charcoal-muted); margin-bottom:1rem;">Quick questions on lessons & bookings</p>
+            <div style="font-size:1.1rem; font-weight:700; color:var(--navy); margin-bottom:0.5rem;" id="contact-whatsapp-display" data-biz="whatsapp">+27 84 325 2262</div>
+            <span class="badge badge-success" style="font-size:0.7rem; background:#25D366; color:#fff;">Live WhatsApp</span>
+            <div style="margin-top:1.25rem;">
+              <a href="https://wa.me/27843252262" target="_blank" id="contact-whatsapp-link" data-biz-link="whatsapp" class="btn btn-primary btn-sm btn-block" style="background-color:#25D366; border-color:#25D366; color:#ffffff;">
+                Open WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Email Card -->
+          <div style="background:var(--white-pure); padding:2rem; border-radius:var(--radius-lg); border:1px solid var(--neutral-200); text-align:center;">
+            <div style="font-size:2.5rem; margin-bottom:0.75rem;">✉️</div>
+            <h4>Email Correspondence</h4>
+            <p style="font-size:0.875rem; color:var(--charcoal-muted); margin-bottom:1rem;">Official quotations & fleet contracts</p>
+            <div style="font-size:1.05rem; font-weight:700; color:var(--navy); margin-bottom:0.5rem;" id="contact-email-display" data-biz="email">info@aajtransport.co.za</div>
+            <span class="badge badge-warning" style="font-size:0.7rem;">Official Inbox</span>
+            <div style="margin-top:1.25rem;">
+              <a href="mailto:info@aajtransport.co.za?subject=AAJ%20Transport%20Enquiry" id="contact-email-link" data-biz-link="email" class="btn btn-outline-navy btn-sm btn-block">Email Us</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form and Location Grid -->
+        <div class="grid grid-2">
+          <!-- Form -->
+          <div style="background:var(--white-pure); padding:2.5rem; border-radius:var(--radius-xl); border:1px solid var(--neutral-200); box-shadow:var(--shadow-sm);">
+            <h3 style="margin-bottom:0.5rem;">Send Us a Message</h3>
+            <p style="font-size:0.9rem; color:var(--charcoal-muted); margin-bottom:1.5rem;">Fill out the details below for a simulated consultation request.</p>
+
+            <form id="general-contact-form" onsubmit="handleContactSubmit(event)">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Full Name *</label>
+                <input type="text" id="contact-name" class="form-control" placeholder="e.g. Kagiso Motsepe" required />
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+
+              <div class="grid grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="contact-phone">Phone Number *</label>
+                  <input type="tel" id="contact-phone" class="form-control" placeholder="e.g. 082 555 1234" required />
+                  <div class="invalid-feedback">Please enter a valid phone number.</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="contact-email">Email Address *</label>
+                  <input type="email" id="contact-email" class="form-control" placeholder="e.g. kagiso@example.com" required />
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-subject">Area of Interest *</label>
+                <select id="contact-subject" class="form-control" required>
+                  <option value="Code 8 Training">Code 8 Driver Training (Light Cars)</option>
+                  <option value="Code 10 Commercial">Code 10 Commercial Truck Training (4 Trucks Fleet)</option>
+                  <option value="Code 14 Articulated">Code 14 Heavy Articulated Combination Training</option>
+                  <option value="School Transport">School Transport Shuttle Services</option>
+                  <option value="Corporate Fleet Quote">Corporate / Company Fleet Quote</option>
+                  <option value="General Question">General Question</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Your Message or Question *</label>
+                <textarea id="contact-message" class="form-control" rows="4" placeholder="Tell us how we can help you..." required></textarea>
+                <div class="invalid-feedback">Please enter your message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                SEND MESSAGE (DEMO)
+              </button>
+            </form>
+          </div>
+
+          <!-- Location & Depot Details -->
+          <div>
+            <div style="background:var(--white-pure); padding:2.5rem; border-radius:var(--radius-xl); border:1px solid var(--neutral-200); box-shadow:var(--shadow-sm); margin-bottom:2rem;">
+              <h3 style="margin-bottom:1rem;">Paarl Training Depot & Grounds</h3>
+              <p style="font-size:0.95rem; margin-bottom:1.5rem;">
+                📍 <strong>Depot Address:</strong> <span id="contact-address-display" data-biz="address">Central Paarl Training Grounds & Administrative Office, Paarl, Western Cape, 7646</span>.
+              </p>
+
+              <h4 style="font-size:1.1rem; margin-bottom:0.75rem;">Operating Hours</h4>
+              <ul style="list-style:none; font-size:0.9rem; margin-bottom:1.5rem;">
+                <li style="margin-bottom:0.4rem;"><strong>Monday – Friday:</strong> 07:30 – 17:30</li>
+                <li style="margin-bottom:0.4rem;"><strong>Saturday:</strong> 08:00 – 14:00</li>
+                <li><strong>Sunday & Public Holidays:</strong> Closed (Pre-booked test runs only)</li>
+              </ul>
+
+              <h4 style="font-size:1.1rem; margin-bottom:0.75rem;">Service Corridor Areas</h4>
+              <div class="flex gap-1" style="flex-wrap:wrap;">
+                <span class="badge badge-navy">Paarl Central</span>
+                <span class="badge badge-navy">Northern Paarl</span>
+                <span class="badge badge-navy">Southern Paarl</span>
+                <span class="badge badge-navy">Mbekweni</span>
+                <span class="badge badge-navy">Wellington</span>
+              </div>
+            </div>
+
+            <!-- Visual Map Placeholder Card -->
+            <div style="background:var(--navy); color:var(--white); padding:2rem; border-radius:var(--radius-xl); border:1px solid var(--gold-border); text-align:center;">
+              <div style="font-size:3rem; margin-bottom:0.5rem;">🗺️</div>
+              <h4 style="color:var(--white);">Paarl Regional Map</h4>
+              <p style="font-size:0.85rem; color:var(--neutral-300); margin-bottom:1.25rem;">
+                Interactive Google Maps integration will be enabled upon physical depot coordinates confirmation by client.
+              </p>
+              <a href="../pages/book-a-lesson.html" class="btn btn-primary btn-sm">Try Interactive Booking Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Confirmation Modal -->
+    <div class="modal-backdrop" id="contact-modal">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3>Message Sent (Demonstration)</h3>
+          <button class="modal-close" onclick="closeContactModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="alert alert-info">
+            ✅ <strong>Simulated Message Dispatched:</strong> Thank you for reaching out. In this Phase 1 demonstration, your message has been processed successfully.
+          </div>
+          <p><strong>Name:</strong> <span id="conf-contact-name"></span></p>
+          <p><strong>Topic:</strong> <span id="conf-contact-subject"></span></p>
+          <p style="font-size:0.85rem; color:var(--charcoal-muted); margin-top:1rem;">
+            When live backend is deployed, enquiries will alert AAJ office dispatch staff in real time.
+          </p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-navy" onclick="closeContactModal()">Close</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-placeholder"></div>
+
+  <script src="../js/config/appConfig.js"></script>
+  <script src="../js/validation/formValidator.js"></script>
+  <script src="../js/components/nav.js"></script>
+  <script src="../js/components/footer.js"></script>
+
+  <script>
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('contact-name').value;
+      const phone = document.getElementById('contact-phone').value;
+      const email = document.getElementById('contact-email').value;
+      const subject = document.getElementById('contact-subject').value;
+      const msg = document.getElementById('contact-message').value;
+
+      let valid = true;
+      valid = FormValidator.validateField(document.getElementById('contact-name'), FormValidator.validateRequired(name), "Required") && valid;
+      valid = FormValidator.validateField(document.getElementById('contact-phone'), FormValidator.validatePhone(phone), "Invalid phone") && valid;
+      valid = FormValidator.validateField(document.getElementById('contact-email'), FormValidator.validateEmail(email), "Invalid email") && valid;
+      valid = FormValidator.validateField(document.getElementById('contact-message'), FormValidator.validateRequired(msg), "Required") && valid;
+
+      if (!valid) return;
+
+      document.getElementById('conf-contact-name').textContent = `${name} (${phone} • ${email})`;
+      document.getElementById('conf-contact-subject').textContent = subject;
+
+      document.getElementById('contact-modal').classList.add('active');
+    }
+
+    function closeContactModal() {
+      document.getElementById('contact-modal').classList.remove('active');
+      document.getElementById('general-contact-form').reset();
+    }
+  </script>
+</body>
+</html>

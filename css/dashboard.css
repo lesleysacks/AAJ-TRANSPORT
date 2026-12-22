@@ -1,0 +1,435 @@
+/* ==========================================================================
+   AAJ TRANSPORT — MANAGEMENT DASHBOARD STYLES
+   Sidebar, Navigation, KPI Widgets, Interactive Tables, Charts
+   ========================================================================== */
+
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #F1F4F9;
+  font-family: var(--font-sans);
+}
+
+/* Dashboard Top Alert Banner */
+.dash-banner {
+  background-color: var(--navy-dark);
+  color: var(--white);
+  padding: 0.6rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--gold);
+  font-size: 0.85rem;
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+}
+
+.dash-banner .badge-demo-dash {
+  background-color: var(--gold);
+  color: var(--navy-dark);
+  font-weight: 800;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+}
+
+/* Sidebar */
+.dash-sidebar {
+  width: 260px;
+  background-color: var(--navy);
+  color: var(--white);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-normal);
+  z-index: 1000;
+}
+
+.dash-sidebar-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.dash-sidebar-brand {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 0.03em;
+}
+
+.dash-sidebar-brand span {
+  color: var(--gold);
+}
+
+.dash-nav {
+  list-style: none;
+  padding: 1.25rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex-grow: 1;
+}
+
+.dash-nav-item button {
+  width: 100%;
+  background: none;
+  border: none;
+  color: var(--neutral-300);
+  padding: 0.85rem 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.925rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--transition-fast);
+}
+
+.dash-nav-item button:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: var(--white);
+}
+
+.dash-nav-item button.active {
+  background-color: var(--gold);
+  color: var(--navy-dark);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(198, 161, 91, 0.25);
+}
+
+.dash-nav-icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.dash-sidebar-footer {
+  padding: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Content Area */
+.dash-main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dash-topbar {
+  background-color: var(--white-pure);
+  border-bottom: 1px solid var(--neutral-200);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dash-page-title h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0;
+  color: var(--navy);
+}
+
+.dash-page-title p {
+  font-size: 0.85rem;
+  color: var(--charcoal-muted);
+  margin-bottom: 0;
+}
+
+.dash-content {
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+/* Dashboard Tab Panes */
+.dash-pane {
+  display: none;
+}
+
+.dash-pane.active {
+  display: block;
+}
+
+/* KPI Cards Grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.kpi-card {
+  background-color: var(--white-pure);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--neutral-200);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kpi-text .kpi-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--charcoal-muted);
+  margin-bottom: 0.35rem;
+}
+
+.kpi-text .kpi-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.kpi-text .kpi-sub {
+  font-size: 0.775rem;
+  color: var(--success);
+  margin-top: 0.35rem;
+  font-weight: 600;
+}
+
+.kpi-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background-color: var(--gold-tint);
+  color: var(--gold-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+/* Dashboard Card */
+.dash-card {
+  background-color: var(--white-pure);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--neutral-200);
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.dash-card-header {
+  padding: 1.25rem 1.75rem;
+  border-bottom: 1px solid var(--neutral-200);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.dash-card-header h2, .dash-card-header h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0;
+}
+
+.dash-card-body {
+  padding: 1.75rem;
+}
+
+/* Search & Action Bar */
+.dash-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.dash-search-input {
+  max-width: 320px;
+  padding: 0.6rem 1rem;
+  font-size: 0.875rem;
+  border: 1px solid var(--neutral-200);
+  border-radius: var(--radius-md);
+}
+
+.dash-select-filter {
+  padding: 0.6rem 1rem;
+  font-size: 0.875rem;
+  border: 1px solid var(--neutral-200);
+  border-radius: var(--radius-md);
+  background-color: var(--white-pure);
+}
+
+/* Datatable */
+.dash-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.dash-table th {
+  background-color: #F8FAFC;
+  color: var(--navy);
+  font-weight: 700;
+  text-align: left;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--neutral-200);
+  white-space: nowrap;
+}
+
+.dash-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--neutral-200);
+  color: var(--charcoal);
+  vertical-align: middle;
+}
+
+.dash-table tr:hover td {
+  background-color: #F8FAFC;
+}
+
+/* Status Badges */
+.status-pill {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.status-confirmed {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+}
+
+.status-pending {
+  background-color: #FFF3E0;
+  color: #E65100;
+}
+
+.status-completed {
+  background-color: #E1F5FE;
+  color: #0288D1;
+}
+
+/* Simulated SVG Charts */
+.chart-container {
+  width: 100%;
+  height: 280px;
+  display: flex;
+  align-items: flex-end;
+  gap: 2rem;
+  padding: 1.5rem 1rem 0.5rem 1rem;
+  border-bottom: 1px solid var(--neutral-200);
+}
+
+.chart-bar-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.chart-bars-wrap {
+  width: 100%;
+  max-width: 60px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 200px;
+}
+
+.bar-code8 {
+  width: 30%;
+  background-color: #3182CE;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  transition: height 0.5s ease;
+}
+
+.bar-code10 {
+  width: 40%;
+  background-color: var(--gold);
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  transition: height 0.5s ease;
+}
+
+.bar-code14 {
+  width: 30%;
+  background-color: var(--navy);
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  transition: height 0.5s ease;
+}
+
+.chart-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--charcoal-muted);
+  margin-top: 0.75rem;
+}
+
+.chart-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+@media (max-width: 1024px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-layout {
+    flex-direction: column;
+  }
+  .dash-sidebar {
+    width: 100%;
+  }
+  .dash-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    padding: 0.75rem;
+  }
+  .dash-nav-item button {
+    white-space: nowrap;
+    padding: 0.5rem 0.85rem;
+    font-size: 0.825rem;
+  }
+  .dash-content {
+    padding: 1rem;
+  }
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}

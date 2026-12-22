@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Fleet | AAJ Transport Paarl | Code 10, 14, Cars & Minibuses</title>
+  <meta name="description" content="View the AAJ Transport commercial fleet in Paarl: 4 Code 10 trucks, 1 Code 14 articulated truck, dual-control cars, and passenger minibuses.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+  
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div id="site-header-placeholder"></div>
+
+  <main>
+    <!-- Fleet Header -->
+    <section class="section section-navy" style="padding-top:4rem; padding-bottom:4rem;">
+      <div class="container container-wide">
+        <span class="badge badge-gold" style="margin-bottom:1rem;">COMMERCIAL & PASSENGER FLEET SHOWCASE</span>
+        <h1 style="color:var(--white); font-size:2.85rem; margin-bottom:1rem;">Our Training & Transport Fleet</h1>
+        <p style="font-size:1.15rem; max-width:760px; color:var(--neutral-200); margin-bottom:1.5rem;">
+          Maintained to uncompromising safety and roadworthiness standards. Explore our verified commercial trucks, learner cars, and passenger minibuses operating in Paarl.
+        </p>
+        <div class="alert alert-demo" style="max-width:800px; margin-bottom:0;">
+          🛡️ <strong>FLEET VERIFICATION NOTICE:</strong> Confirmed core fleet assets include <strong>four Code 10 commercial trucks</strong> and <strong>one Code 14 heavy articulated combination</strong>. Additional dual-control cars and passenger minibuses operate in the fleet. Images are representative demonstration assets pending verified photoshoot.
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Fleet Gallery -->
+    <section class="section section-alt">
+      <div class="container container-wide">
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs" id="fleet-filter-tabs">
+          <button class="filter-btn active" data-filter="all">All Fleet Vehicles</button>
+          <button class="filter-btn" data-filter="code-10">Code 10 Trucks (4 Verified)</button>
+          <button class="filter-btn" data-filter="code-14">Code 14 Trucks (1 Verified)</button>
+          <button class="filter-btn" data-filter="cars">Code 8 Training Cars</button>
+          <button class="filter-btn" data-filter="minibuses">Passenger Minibuses</button>
+        </div>
+
+        <!-- Vehicle Grid -->
+        <div class="grid grid-3" id="fleet-vehicles-grid">
+          <!-- Dynamic rendering via JS, with static fallback -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Vehicle Details Modal -->
+    <div class="modal-backdrop" id="vehicle-details-modal">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="modal-vehicle-title">Vehicle Specifications</h3>
+          <button class="modal-close" onclick="closeVehicleModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div style="margin-bottom:1.25rem;">
+            <img id="modal-vehicle-img" src="" alt="Vehicle Illustration" style="border-radius:var(--radius-md); width:100%;" />
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+            <span class="badge badge-gold" id="modal-vehicle-category"></span>
+            <span class="status-pill status-confirmed" id="modal-vehicle-status"></span>
+          </div>
+          <p id="modal-vehicle-desc" style="font-size:0.925rem;"></p>
+          <div class="alert alert-info" id="modal-vehicle-notice" style="font-size:0.8rem; padding:0.6rem 0.8rem;"></div>
+          
+          <h4 style="margin-top:1.5rem; margin-bottom:0.75rem;">Technical Specifications</h4>
+          <ul class="vehicle-specs-list" id="modal-vehicle-specs">
+            <!-- Injected specs -->
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <a href="../pages/book-a-lesson.html" class="btn btn-primary btn-sm">Book Lesson in this Category</a>
+          <button class="btn btn-navy btn-sm" onclick="closeVehicleModal()">Close</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-placeholder"></div>
+
+  <script src="../js/config/appConfig.js"></script>
+  <script src="../js/services/fleetService.js"></script>
+  <script src="../js/components/nav.js"></script>
+  <script src="../js/components/footer.js"></script>
+
+  <script>
+    let allVehicles = [];
+
+    async function initFleetPage() {
+      allVehicles = await FleetService.getVehicles('all');
+      renderFleetCards(allVehicles);
+      bindFilterTabs();
+    }
+
+    function renderFleetCards(vehicles) {
+      const grid = document.getElementById('fleet-vehicles-grid');
+      if (!grid) return;
+
+      grid.innerHTML = vehicles.map(v => `
+        <div class="vehicle-card" data-category="${v.category}">
+          <div class="vehicle-img-wrapper">
+            <img src="../${v.image}" alt="${v.name}" />
+            <span class="vehicle-status-badge">${v.isVerifiedCount ? 'Verified AAJ Asset' : 'Active Fleet Asset'}</span>
+          </div>
+          <div class="vehicle-card-body">
+            <div class="vehicle-card-header">
+              <span class="vehicle-category-sub">${v.categoryLabel}</span>
+              <h3>${v.name}</h3>
+            </div>
+            <p>${v.description}</p>
+            <ul class="vehicle-specs-list">
+              <li><span class="spec-label">Capacity:</span> <span class="spec-val">${v.specs.capacity}</span></li>
+              <li><span class="spec-label">Brakes:</span> <span class="spec-val">${v.specs.braking}</span></li>
+              <li><span class="spec-label">Transmission:</span> <span class="spec-val">${v.specs.transmission}</span></li>
+            </ul>
+            <div class="vehicle-photo-notice">${v.imageNotice}</div>
+            <div style="display:flex; gap:0.5rem; margin-top:auto;">
+              <button class="btn btn-outline-navy btn-sm" style="flex:1;" onclick="openVehicleModal('${v.id}')">View Specs</button>
+              <a href="../pages/book-a-lesson.html" class="btn btn-primary btn-sm" style="flex:1;">Book Lesson</a>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function bindFilterTabs() {
+      const buttons = document.querySelectorAll('#fleet-filter-tabs .filter-btn');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          buttons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.dataset.filter;
+          if (filter === 'all') {
+            renderFleetCards(allVehicles);
+          } else {
+            const filtered = allVehicles.filter(v => v.category === filter);
+            renderFleetCards(filtered);
+          }
+        });
+      });
+    }
+
+    function openVehicleModal(vehicleId) {
+      const v = allVehicles.find(item => item.id === vehicleId);
+      if (!v) return;
+
+      document.getElementById('modal-vehicle-title').textContent = v.name;
+      document.getElementById('modal-vehicle-img').src = `../${v.image}`;
+      document.getElementById('modal-vehicle-category').textContent = v.categoryLabel;
+      document.getElementById('modal-vehicle-status').textContent = v.availability;
+      document.getElementById('modal-vehicle-desc').textContent = v.description;
+      document.getElementById('modal-vehicle-notice').innerHTML = `<strong>Verification Status:</strong> ${v.verificationStatus}`;
+
+      const specsList = document.getElementById('modal-vehicle-specs');
+      specsList.innerHTML = `
+        <li><span class="spec-label">Vehicle Type:</span> <span class="spec-val">${v.specs.type}</span></li>
+        <li><span class="spec-label">Capacity / Mass:</span> <span class="spec-val">${v.specs.capacity}</span></li>
+        <li><span class="spec-label">Transmission:</span> <span class="spec-val">${v.specs.transmission}</span></li>
+        <li><span class="spec-label">Braking System:</span> <span class="spec-val">${v.specs.braking}</span></li>
+        <li><span class="spec-label">Training Purpose:</span> <span class="spec-val">${v.specs.purpose}</span></li>
+      `;
+
+      document.getElementById('vehicle-details-modal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVehicleModal() {
+      document.getElementById('vehicle-details-modal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('DOMContentLoaded', initFleetPage);
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+{
+  "theme": {
+    "primaryColor": "#142B45",
+    "primaryDark": "#0a1828",
+    "primaryLight": "#1f3e62",
+    "accentColor": "#C6A15B",
+    "accentLight": "#dfc285",
+    "accentDark": "#a8843e",
+    "backgroundColor": "#F5F6F7",
+    "surfaceColor": "#FFFFFF",
+    "textColor": "#303B46",
+    "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+  },
+  "company": {
+    "name": "AAJ Transport",
+    "shortName": "AAJ",
+    "tagline": "Learn. Drive. Move Forward.",
+    "founded": "Established in Paarl",
+    "divisions": {
+      "primary": {
+        "name": "AAJ Driving Academy",
+        "badge": "Primary Division",
+        "description": "Professional K53 driver training for Code 8 (light motor vehicles), Code 10 (medium vehicles), and Code 14 (heavy articulated vehicles)."
+      },
+      "secondary": {
+        "name": "AAJ School Transport",
+        "badge": "Secondary Division",
+        "description": "Safe, reliable, and punctual daily learner shuttle services connecting Paarl and surrounding Western Cape communities."
+      }
+    },
+    "location": {
+      "city": "Paarl",
+      "region": "Cape Winelands",
+      "province": "Western Cape",
+      "country": "South Africa",
+      "addressPlaceholder": "Central Paarl Depot & Training Grounds, Western Cape, 7646 (Exact street address to be confirmed by AAJ)",
+      "serviceAreas": [
+        "Paarl Central",
+        "Northern Paarl",
+        "Southern Paarl",
+        "Mbekweni",
+        "Wellington",
+        "Simondium & Franschhoek Corridor"
+      ]
+    },
+    "contact": {
+      "phonePlaceholder": "+27 (0)21 872 0000",
+      "phoneDisplay": "+27 21 872 0000 (To be confirmed)",
+      "mobilePlaceholder": "+27 (0)82 000 0000",
+      "whatsapp": "https://wa.me/27843252262",
+      "whatsappDisplay": "WhatsApp AAJ Office (Demo)",
+      "emailPlaceholder": "info@aajtransport.co.za",
+      "supportEmail": "bookings@aajtransport.co.za",
+      "hours": {
+        "weekdays": "Monday – Friday: 07:30 – 17:30",
+        "saturday": "Saturday: 08:00 – 14:00",
+        "sunday": "Sunday & Public Holidays: Closed (Pre-booked test runs only)"
+      }
+    },
+    "brandColors": {
+      "navy": "#142B45",
+      "gold": "#C6A15B",
+      "white": "#F5F6F7",
+      "charcoal": "#303B46"
+    },
+    "disclaimer": "This is a frontend demonstration presentation for AAJ Transport. All contact numbers, addresses, and transaction functions are illustrative prototypes."
+  }
+}

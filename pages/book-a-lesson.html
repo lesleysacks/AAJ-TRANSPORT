@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Lesson (Demonstration) | AAJ Transport Paarl</title>
+  <meta name="description" content="Experience the interactive 7-step driving lesson booking demonstration for Code 8, Code 10, and Code 14 driver training in Paarl.">
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo.svg">
+  
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+
+  <style>
+    /* Wizard specific styling */
+    .wizard-card {
+      background-color: var(--white-pure);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--neutral-200);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      margin-bottom: 3rem;
+    }
+
+    .wizard-header-bar {
+      background-color: var(--navy);
+      color: var(--white);
+      padding: 1.5rem 2rem;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .wizard-steps-nav {
+      display: flex;
+      background-color: var(--neutral-100);
+      border-bottom: 1px solid var(--neutral-200);
+      padding: 0.75rem 1.5rem;
+      overflow-x: auto;
+      gap: 0.5rem;
+    }
+
+    .wizard-step-indicator {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 0.85rem;
+      border-radius: var(--radius-full);
+      font-size: 0.825rem;
+      font-weight: 700;
+      color: var(--charcoal-muted);
+      background-color: var(--white-pure);
+      border: 1px solid var(--neutral-200);
+      white-space: nowrap;
+      cursor: default;
+    }
+
+    .wizard-step-indicator .step-num {
+      width: 22px;
+      height: 22px;
+      border-radius: var(--radius-full);
+      background-color: var(--neutral-200);
+      color: var(--charcoal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+    }
+
+    .wizard-step-indicator.active {
+      color: var(--navy);
+      border-color: var(--gold);
+      background-color: var(--gold-tint);
+    }
+
+    .wizard-step-indicator.active .step-num {
+      background-color: var(--gold);
+      color: var(--navy-dark);
+      font-weight: 900;
+    }
+
+    .wizard-step-indicator.completed {
+      color: var(--success);
+      border-color: var(--success);
+      background-color: var(--success-bg);
+    }
+
+    .wizard-step-indicator.completed .step-num {
+      background-color: var(--success);
+      color: var(--white);
+    }
+
+    .wizard-body {
+      padding: 2.5rem;
+      min-height: 380px;
+    }
+
+    .wizard-footer-bar {
+      padding: 1.25rem 2.5rem;
+      background-color: var(--neutral-100);
+      border-top: 1px solid var(--neutral-200);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Category selection cards in wizard */
+    .category-select-card {
+      background-color: var(--white-pure);
+      border: 2px solid var(--neutral-200);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .category-select-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .category-select-card.selected {
+      border-color: var(--navy);
+      background-color: #F8FAFC;
+      box-shadow: 0 0 0 2px var(--navy);
+    }
+
+    .category-select-card .radio-indicator {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      width: 22px;
+      height: 22px;
+      border-radius: var(--radius-full);
+      border: 2px solid var(--neutral-300);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .category-select-card.selected .radio-indicator {
+      border-color: var(--navy);
+      background-color: var(--navy);
+    }
+
+    .category-select-card.selected .radio-indicator::after {
+      content: '';
+      width: 8px;
+      height: 8px;
+      background-color: var(--gold);
+      border-radius: var(--radius-full);
+    }
+
+    /* Package select cards */
+    .package-select-card {
+      background-color: var(--white-pure);
+      border: 2px solid var(--neutral-200);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      margin-bottom: 1rem;
+    }
+
+    .package-select-card:hover {
+      border-color: var(--gold);
+    }
+
+    .package-select-card.selected {
+      border-color: var(--gold);
+      background-color: #FFFDF9;
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .pkg-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.35rem;
+    }
+
+    .pkg-price-text {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+    }
+
+    .pkg-features-mini {
+      list-style: none;
+      font-size: 0.825rem;
+      color: var(--charcoal);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+
+    /* Time Slot Pills */
+    .time-slot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      max-width: 600px;
+      margin: 1.5rem 0;
+    }
+
+    .time-slot-pill {
+      background-color: var(--white-pure);
+      border: 2px solid var(--neutral-200);
+      border-radius: var(--radius-md);
+      padding: 1rem;
+      text-align: center;
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .time-slot-pill:hover {
+      border-color: var(--gold);
+    }
+
+    .time-slot-pill.selected {
+      background-color: var(--navy);
+      border-color: var(--navy);
+      color: var(--gold);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Summary table in step 6 */
+    .summary-card {
+      background-color: var(--neutral-100);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      border: 1px solid var(--neutral-200);
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--neutral-200);
+      font-size: 0.95rem;
+    }
+
+    .summary-row:last-child {
+      border-bottom: none;
+    }
+
+    .summary-label {
+      color: var(--charcoal-muted);
+      font-weight: 600;
+    }
+
+    .summary-value {
+      color: var(--navy);
+      font-weight: 700;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="site-header-placeholder"></div>
+
+  <main>
+    <!-- Header -->
+    <section class="section section-navy" style="padding-top:3.5rem; padding-bottom:3.5rem;">
+      <div class="container container-wide">
+        <span class="badge badge-gold" style="margin-bottom:0.75rem;">FRONTEND DEMONSTRATION WORKFLOW</span>
+        <h1 style="color:var(--white); font-size:2.85rem; margin-bottom:1rem;">Interactive Booking Demonstration</h1>
+        <p style="font-size:1.15rem; max-width:760px; color:var(--neutral-200); margin-bottom:1rem;">
+          Experience how customers will book their driving lessons and heavy-vehicle training with AAJ Transport. Complete the 7-step flow below.
+        </p>
+        <div class="alert alert-demo" style="max-width:800px; margin-bottom:0;">
+          💡 <strong>DEMO MODE ACTIVE:</strong> No actual booking will be transmitted and no financial charges will occur. Your demo booking will immediately reflect in the Management Dashboard Demo.
+        </div>
+      </div>
+    </section>
+
+    <!-- Wizard Section -->
+    <section class="section section-alt">
+      <div class="container container-wide" style="max-width:960px;">
+
+        <div class="wizard-card" id="booking-wizard-card">
+          <!-- Wizard Top Bar -->
+          <div class="wizard-header-bar flex items-center justify-between">
+            <div>
+              <h3 style="color:var(--white); margin-bottom:0.25rem;">Lesson Booking Wizard</h3>
+              <p style="color:var(--neutral-300); font-size:0.85rem; margin-bottom:0;">Paarl Driving Academy • Step-by-Step Demonstration</p>
+            </div>
+            <span class="badge badge-gold">Demo Simulator</span>
+          </div>
+
+          <!-- Wizard Steps Stepper -->
+          <div class="wizard-steps-nav">
+            <div class="wizard-step-indicator active" id="indicator-step-1">
+              <span class="step-num">1</span> <span>Category</span>
+            </div>
+            <div class="wizard-step-indicator" id="indicator-step-2">
+              <span class="step-num">2</span> <span>Package</span>
+            </div>
+            <div class="wizard-step-indicator" id="indicator-step-3">
+              <span class="step-num">3</span> <span>Date</span>
+            </div>
+            <div class="wizard-step-indicator" id="indicator-step-4">
+              <span class="step-num">4</span> <span>Time Slot</span>
+            </div>
+            <div class="wizard-step-indicator" id="indicator-step-5">
+              <span class="step-num">5</span> <span>Customer Info</span>
+            </div>
+            <div class="wizard-step-indicator" id="indicator-step-6">
+              <span class="step-num">6</span> <span>Review</span>
+            </div>
+            <div class="wizard-step-indicator" id="indicator-step-7">
+              <span class="step-num">7</span> <span>Confirmed</span>
+            </div>
+          </div>
+
+          <!-- Wizard Body Panels -->
+          <div class="wizard-body">
+
+            <!-- STEP 1: Licence Category -->
+            <div id="wizard-step-1">
+              <h3 style="margin-bottom:0.5rem;">Step 1: Select Your Licence Category</h3>
+              <p style="font-size:0.95rem; color:var(--charcoal-muted); margin-bottom:1.75rem;">
+                Choose the vehicle classification you want to train for in Paarl:
+              </p>
+
+              <div class="grid grid-3">
+                <!-- Code 8 Card -->
+                <div class="category-select-card" data-category="code-8">
+                  <div class="radio-indicator"></div>
+                  <div style="font-size:2rem; margin-bottom:0.5rem;">🚗</div>
+                  <h4>Code 8 (Class B / EB)</h4>
+                  <span class="badge badge-navy" style="font-size:0.7rem; margin-bottom:0.75rem; align-self:flex-start;">Light Motor Vehicles</span>
+                  <p style="font-size:0.85rem; color:var(--charcoal-light); margin-bottom:0;">Dual-control cars (Manual & Auto), parallel parking, hill starts, Paarl road prep.</p>
+                </div>
+
+                <!-- Code 10 Card (Default Selected) -->
+                <div class="category-select-card selected" data-category="code-10">
+                  <div class="radio-indicator"></div>
+                  <div style="font-size:2rem; margin-bottom:0.5rem;">🚚</div>
+                  <h4>Code 10 (Class C1)</h4>
+                  <span class="badge badge-gold" style="font-size:0.7rem; margin-bottom:0.75rem; align-self:flex-start;">4 Confirmed Fleet Trucks</span>
+                  <p style="font-size:0.85rem; color:var(--charcoal-light); margin-bottom:0;">Rigid commercial trucks up to 16,000 kg, air brake checks, commercial yard tests.</p>
+                </div>
+
+                <!-- Code 14 Card -->
+                <div class="category-select-card" data-category="code-14">
+                  <div class="radio-indicator"></div>
+                  <div style="font-size:2rem; margin-bottom:0.5rem;">🚛</div>
+                  <h4>Code 14 (Class EC)</h4>
+                  <span class="badge badge-navy" style="font-size:0.7rem; margin-bottom:0.75rem; align-self:flex-start;">Heavy Articulated Truck</span>
+                  <p style="font-size:0.85rem; color:var(--charcoal-light); margin-bottom:0;">Tractor-trailer combinations, 5th-wheel coupling, trailer reverse alley docking.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 2: Lesson Package -->
+            <div id="wizard-step-2" style="display:none;">
+              <h3 style="margin-bottom:0.5rem;">Step 2: Select a Lesson Package</h3>
+              <p style="font-size:0.95rem; color:var(--charcoal-muted); margin-bottom:1.5rem;">
+                Choose an individual lesson or bundled package:
+              </p>
+
+              <div id="wizard-packages-container">
+                <!-- Dynamically loaded packages based on category -->
+              </div>
+            </div>
+
+            <!-- STEP 3: Preferred Date -->
+            <div id="wizard-step-3" style="display:none;">
+              <h3 style="margin-bottom:0.5rem;">Step 3: Select Your Preferred Date</h3>
+              <p style="font-size:0.95rem; color:var(--charcoal-muted); margin-bottom:1.75rem;">
+                Select when you would like to conduct your practical driving session in Paarl:
+              </p>
+
+              <div style="max-width:400px;">
+                <div class="form-group">
+                  <label class="form-label" for="booking-date">Preferred Lesson Date *</label>
+                  <input type="date" id="booking-date" class="form-control" style="font-size:1.1rem; padding:0.85rem;" />
+                  <div class="invalid-feedback">Please choose a valid upcoming date.</div>
+                  <div class="form-helper">Lessons operate Mon–Fri 07:30–17:30 and Sat 08:00–14:00.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 4: Preferred Time Slot -->
+            <div id="wizard-step-4" style="display:none;">
+              <h3 style="margin-bottom:0.5rem;">Step 4: Select an Illustrative Time Slot</h3>
+              <p style="font-size:0.95rem; color:var(--charcoal-muted); margin-bottom:1.5rem;">
+                Choose from demonstration instructor appointment slots:
+              </p>
+
+              <div class="time-slot-grid">
+                <div class="time-slot-pill selected" data-slot="08:00 – 10:00">
+                  <div>🌅 Morning Slot 1</div>
+                  <div style="font-size:1.15rem; margin-top:0.25rem;">08:00 – 10:00</div>
+                  <span class="badge badge-success" style="font-size:0.65rem; margin-top:0.35rem;">Demo Available</span>
+                </div>
+
+                <div class="time-slot-pill" data-slot="10:15 – 12:15">
+                  <div>☀️ Mid-Morning Slot 2</div>
+                  <div style="font-size:1.15rem; margin-top:0.25rem;">10:15 – 12:15</div>
+                  <span class="badge badge-success" style="font-size:0.65rem; margin-top:0.35rem;">Demo Available</span>
+                </div>
+
+                <div class="time-slot-pill" data-slot="13:00 – 15:00">
+                  <div>🌤️ Afternoon Slot 3</div>
+                  <div style="font-size:1.15rem; margin-top:0.25rem;">13:00 – 15:00</div>
+                  <span class="badge badge-success" style="font-size:0.65rem; margin-top:0.35rem;">Demo Available</span>
+                </div>
+
+                <div class="time-slot-pill" data-slot="15:15 – 17:15">
+                  <div>🌇 Late Afternoon Slot 4</div>
+                  <div style="font-size:1.15rem; margin-top:0.25rem;">15:15 – 17:15</div>
+                  <span class="badge badge-success" style="font-size:0.65rem; margin-top:0.35rem;">Demo Available</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 5: Customer Information -->
+            <div id="wizard-step-5" style="display:none;">
+              <h3 style="margin-bottom:0.5rem;">Step 5: Customer Information</h3>
+              <p style="font-size:0.95rem; color:var(--charcoal-muted); margin-bottom:1.75rem;">
+                Enter demonstration learner contact details:
+              </p>
+
+              <div class="grid grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="booking-customerName">Full Name *</label>
+                  <input type="text" id="booking-customerName" class="form-control" placeholder="e.g. Siyabonga Ndlovu" />
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="booking-phone">Phone Number *</label>
+                  <input type="tel" id="booking-phone" class="form-control" placeholder="e.g. 082 123 4567" />
+                  <div class="invalid-feedback">Please enter a valid phone number.</div>
+                </div>
+              </div>
+
+              <div class="grid grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="booking-email">Email Address *</label>
+                  <input type="email" id="booking-email" class="form-control" placeholder="e.g. siya@example.com" />
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="booking-suburb">Pickup Suburb in Paarl *</label>
+                  <select id="booking-suburb" class="form-control">
+                    <option value="Paarl Central">Paarl Central</option>
+                    <option value="Northern Paarl">Northern Paarl</option>
+                    <option value="Southern Paarl">Southern Paarl</option>
+                    <option value="Mbekweni">Mbekweni</option>
+                    <option value="Wellington">Wellington</option>
+                    <option value="Other Area in Drakenstein">Other Area in Drakenstein</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-2">
+                <div class="form-group">
+                  <label class="form-label" for="booking-hasLearnersLicence">Do you have a valid Learner's Licence?</label>
+                  <select id="booking-hasLearnersLicence" class="form-control">
+                    <option value="Yes">Yes, I hold a valid Learner's Permit</option>
+                    <option value="Booking Soon">No, currently preparing to write my test</option>
+                    <option value="Need Assistance">No, need advice on writing my learners test</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="booking-notes">Special Requests / Experience Level</label>
+                  <input type="text" id="booking-notes" class="form-control" placeholder="e.g. Complete beginner or need yard parking refresher" />
+                </div>
+              </div>
+            </div>
+
+            <!-- STEP 6: Review Summary -->
+            <div id="wizard-step-6" style="display:none;">
+              <h3 style="margin-bottom:0.5rem;">Step 6: Review Booking Summary</h3>
+              <p style="font-size:0.95rem; color:var(--charcoal-muted); margin-bottom:1.5rem;">
+                Please verify your demonstration booking details before submitting:
+              </p>
+
+              <div class="summary-card">
+                <div class="summary-row">
+                  <span class="summary-label">Licence Category:</span>
+                  <span class="summary-value" id="summary-category">Code 10 (Medium Truck)</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Selected Package:</span>
+                  <span class="summary-value" id="summary-package">12-Lesson Commercial Master Pack</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Estimated Fee (Sample):</span>
+                  <span class="summary-value" id="summary-price" style="color:var(--gold-dark);">Sample: R4,300</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Preferred Date:</span>
+                  <span class="summary-value" id="summary-date">2026-11-04</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Preferred Time Slot:</span>
+                  <span class="summary-value" id="summary-slot">08:00 – 10:00</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Customer Name & Contact:</span>
+                  <span class="summary-value" id="summary-customer">Siyabonga (082 123 4567)</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Pickup Area:</span>
+                  <span class="summary-value" id="summary-suburb">Paarl Central</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-label">Licencing Status:</span>
+                  <span class="summary-value" id="summary-learners">Learner's Licence: Yes</span>
+                </div>
+              </div>
+
+              <div class="alert alert-demo" style="margin-top:1.5rem; margin-bottom:0;">
+                🛡️ <strong>DEMONSTRATION SUBMISSION NOTE:</strong> Clicking "Submit Demo Booking" will simulate confirmation, generate a booking reference code, and register the entry in the local management dashboard demo. No financial transaction occurs.
+              </div>
+            </div>
+
+            <!-- STEP 7: Completed -->
+            <div id="wizard-step-7" style="display:none; text-align:center; padding:2rem 0;">
+              <div style="font-size:3.5rem; margin-bottom:1rem;">🎉</div>
+              <h2 style="color:var(--navy); margin-bottom:0.5rem;">Demonstration Booking Confirmed!</h2>
+              <p style="font-size:1.1rem; color:var(--charcoal-light); max-width:600px; margin:0 auto 1.5rem auto;">
+                Your simulated reservation has been recorded. You can now inspect it in the Management Dashboard Demo.
+              </p>
+              <div class="flex justify-center gap-2">
+                <a href="../dashboard/index.html" class="btn btn-primary">OPEN MANAGEMENT DASHBOARD DEMO →</a>
+                <button class="btn btn-outline-navy" onclick="location.reload()">Book Another Demo Session</button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Wizard Footer Actions -->
+          <div class="wizard-footer-bar">
+            <button class="btn btn-secondary" id="wizard-prev-btn" style="color:var(--navy); border-color:var(--navy); display:none;">
+              ← PREVIOUS STEP
+            </button>
+            <div style="margin-left:auto;">
+              <button class="btn btn-navy" id="wizard-next-btn">
+                NEXT STEP →
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Confirmation Modal Dialog -->
+    <div class="modal-backdrop" id="booking-confirmation-modal">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3>Demonstration Booking Voucher</h3>
+          <button class="modal-close" id="booking-modal-close">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="alert alert-info" style="margin-bottom:1.5rem;">
+            ✅ <strong>Simulated Booking Voucher Generated</strong><br>
+            <span style="font-size:0.85rem;">Reference Code:</span> <strong style="font-size:1.15rem; color:var(--navy);" id="modal-conf-ref">AAJ-BK-9104</strong>
+          </div>
+
+          <div style="background:var(--neutral-100); padding:1.25rem; border-radius:var(--radius-md); margin-bottom:1.5rem; font-size:0.9rem;">
+            <p style="margin-bottom:0.35rem;"><strong>Category:</strong> <span id="modal-conf-category"></span></p>
+            <p style="margin-bottom:0.35rem;"><strong>Package:</strong> <span id="modal-conf-package"></span></p>
+            <p style="margin-bottom:0.35rem;"><strong>Schedule:</strong> <span id="modal-conf-datetime"></span></p>
+            <p style="margin-bottom:0;"><strong>Learner:</strong> <span id="modal-conf-customer"></span></p>
+          </div>
+
+          <div class="alert alert-demo" style="font-size:0.8rem; padding:0.75rem;">
+            ⚠️ <strong>DEMO MODE NOTICE:</strong> No actual booking has been submitted to traffic authorities or payment gateways. This entry has been stored in your browser session and is visible in the Management Dashboard.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <a href="../dashboard/index.html" class="btn btn-primary btn-sm">View in Management Dashboard →</a>
+          <button class="btn btn-navy btn-sm" id="booking-modal-done">Done</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-placeholder"></div>
+
+  <!-- JavaScript Modules -->
+  <script src="../js/config/appConfig.js"></script>
+  <script src="../js/services/bookingService.js"></script>
+  <script src="../js/validation/formValidator.js"></script>
+  <script src="../js/booking/bookingWizard.js"></script>
+  <script src="../js/components/nav.js"></script>
+  <script src="../js/components/footer.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      BookingWizard.init();
+    });
+  </script>
+</body>
+</html>

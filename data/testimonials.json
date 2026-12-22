@@ -1,0 +1,45 @@
+{
+  "notice": "Demonstration feedback representations illustrating customer experience formats. Subject to client verification upon full production launch.",
+  "testimonials": [
+    {
+      "id": "test-01",
+      "name": "Kagiso M.",
+      "category": "Code 10 Commercial Student",
+      "location": "Paarl East",
+      "rating": 5,
+      "date": "March 2026",
+      "quote": "Training on AAJ's Code 10 trucks gave me real commercial confidence. The instructors explained air-brakes and the reverse alley dock so clearly that I passed my DLTC test on the first attempt.",
+      "outcome": "Passed Code 10 first time; now employed at local Cape Winelands distributor"
+    },
+    {
+      "id": "test-02",
+      "name": "Chantelle B.",
+      "category": "Code 8 Manual Learner",
+      "location": "Northern Paarl",
+      "rating": 5,
+      "date": "February 2026",
+      "quote": "I was very anxious about hill starts and parallel parking. Annelise was so patient and calm in the dual-control car. The mock test before my exam day took away all the stress.",
+      "outcome": "Passed Code 8 manual driving test"
+    },
+    {
+      "id": "test-03",
+      "name": "Sipho D.",
+      "category": "Code 14 Articulated Combination",
+      "location": "Wellington",
+      "rating": 5,
+      "date": "January 2026",
+      "quote": "Finding a driving academy with an actual Code 14 articulated truck and trailer in the Paarl area is rare. Marcus is a master of the reverse dock and coupling routine.",
+      "outcome": "Upgraded to Code 14; certified heavy logistics driver"
+    },
+    {
+      "id": "test-04",
+      "name": "Marianne & David V.",
+      "category": "School Transport Parents",
+      "location": "Paarl Central",
+      "rating": 5,
+      "date": "April 2026",
+      "quote": "The school shuttle has been a blessing for our family. The minibus is always punctual at our gate, our children have seatbelts, and driver Godfrey is wonderful with the kids.",
+      "outcome": "Children commute daily to Paarl primary school with total peace of mind"
+    }
+  ]
+}

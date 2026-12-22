@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradCarM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142B45"/>
+      <stop offset="100%" stop-color="#0c1a2b"/>
+    </linearGradient>
+    <linearGradient id="carBodyM" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgGradCarM)"/>
+  <rect x="20" y="20" width="560" height="320" rx="12" fill="none" stroke="#C6A15B" stroke-width="1.5" stroke-opacity="0.3"/>
+  
+  <g transform="translate(40, 42)">
+    <rect width="190" height="28" rx="6" fill="#C6A15B" fill-opacity="0.2"/>
+    <text x="14" y="19" font-family="'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#C6A15B" letter-spacing="1">CODE 8 • MANUAL CAR</text>
+  </g>
+  <text x="40" y="96" font-family="'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="800" fill="#F5F6F7">Dual-Control Hatchback</text>
+  <text x="40" y="118" font-family="'Segoe UI', Roboto, sans-serif" font-size="13" fill="#C6A15B">Clutch Balancing & K53 Yard Maneuvers • Dual Pedals</text>
+
+  <g transform="translate(70, 105)">
+    <line x1="0" y1="180" x2="460" y2="180" stroke="#303B46" stroke-width="4"/>
+    <line x1="30" y1="190" x2="430" y2="190" stroke="#C6A15B" stroke-width="2" stroke-dasharray="24 16" stroke-opacity="0.4"/>
+
+    <!-- Car Body Profile -->
+    <path d="M 40 152 L 40 135 Q 42 118 68 112 L 125 106 L 180 65 Q 195 58 225 58 L 310 58 Q 335 58 355 80 L 390 120 L 415 125 Q 430 130 430 148 L 430 155 Z" fill="url(#carBodyM)"/>
+    
+    <!-- Navy & Gold Brand Stripes -->
+    <path d="M 40 135 L 430 135 L 430 145 L 40 145 Z" fill="#142B45"/>
+    <rect x="40" y="145" width="390" height="4" fill="#C6A15B"/>
+    
+    <!-- Branding Text -->
+    <text x="180" y="128" font-family="'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="900" fill="#142B45" letter-spacing="2">AAJ TRANSPORT</text>
+    <text x="182" y="141" font-family="'Segoe UI', Roboto, sans-serif" font-size="8" font-weight="700" fill="#F5F6F7" letter-spacing="1">DUAL CONTROL MANUAL</text>
+
+    <!-- Windows -->
+    <!-- Front Windshield -->
+    <path d="M 178 72 L 132 106 L 195 106 L 202 72 Z" fill="#142B45" fill-opacity="0.85"/>
+    <!-- Side Windows -->
+    <rect x="208" y="70" width="55" height="36" rx="2" fill="#142B45" fill-opacity="0.85"/>
+    <path d="M 268 70 L 310 70 Q 330 70 345 88 L 348 106 L 268 106 Z" fill="#142B45" fill-opacity="0.85"/>
+
+    <!-- Roof Student Sign (Magnetic L-Sign) -->
+    <g transform="translate(225, 32)">
+      <rect width="60" height="24" rx="4" fill="#E53E3E"/>
+      <rect x="3" y="3" width="54" height="18" rx="2" fill="#FFFFFF"/>
+      <text x="23" y="17" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="900" fill="#E53E3E">L</text>
+    </g>
+
+    <!-- Wheels -->
+    <g transform="translate(105, 160)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/><circle cx="0" cy="0" r="15" fill="#A0AEC0"/><circle cx="0" cy="0" r="7" fill="#142B45"/><circle cx="0" cy="0" r="3" fill="#C6A15B"/>
+    </g>
+    <g transform="translate(365, 160)">
+      <circle cx="0" cy="0" r="26" fill="#1A202C"/><circle cx="0" cy="0" r="15" fill="#A0AEC0"/><circle cx="0" cy="0" r="7" fill="#142B45"/><circle cx="0" cy="0" r="3" fill="#C6A15B"/>
+    </g>
+  </g>
+</svg>

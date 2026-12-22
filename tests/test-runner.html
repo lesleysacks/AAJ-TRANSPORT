@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AAJ Transport MVP Test Suite</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0c1a2b;
+      color: #F5F6F7;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    .test-card {
+      background: #142B45;
+      border: 1px solid #C6A15B;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    h1 { color: #C6A15B; margin-bottom: 0.5rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 0.8rem;
+    }
+    .badge-pass { background: #2E7D32; color: #fff; }
+    .badge-fail { background: #D32F2F; color: #fff; }
+    .test-item {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .summary-box {
+      background: rgba(198, 161, 91, 0.15);
+      border: 1px solid #C6A15B;
+      padding: 1rem;
+      border-radius: 6px;
+      margin-bottom: 1.5rem;
+    }
+    button {
+      background: #C6A15B;
+      color: #0c1a2b;
+      font-weight: bold;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover { background: #dfc285; }
+  </style>
+</head>
+<body>
+
+  <h1>AAJ Transport Website MVP — Verification Test Suite</h1>
+  <p>Automated frontend testing suite verifying page availability, data integrity, service layers, and validation algorithms.</p>
+
+  <div class="summary-box" id="test-summary">
+    <strong>Status:</strong> Initializing test suite...
+  </div>
+
+  <div class="test-card">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+      <h2>Test Execution Log</h2>
+      <button onclick="runAllTests()">Re-Run All Tests</button>
+    </div>
+    <div id="test-results-list"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/config/appConfig.js"></script>
+  <script src="../js/validation/formValidator.js"></script>
+  <script src="../js/services/bookingService.js"></script>
+  <script src="../js/services/fleetService.js"></script>
+  <script src="../js/services/instructorService.js"></script>
+  <script src="../js/services/customerService.js"></script>
+  <script src="../js/services/paymentService.js"></script>
+
+  <script>
+    const tests = [
+      {
+        name: "Data Integrity: business.json parses and contains Paarl metadata",
+        test: async () => {
+          const data = await AppConfig.loadData('business.json');
+          if (!data || !data.company) throw new Error("Missing company object");
+          if (data.company.location.city !== "Paarl") throw new Error("City is not Paarl");
+          if (!data.company.tagline.includes("Learn. Drive. Move Forward.")) throw new Error("Tagline mismatch");
+        }
+      },
+      {
+        name: "Data Integrity: fleet.json confirms 4 Code 10 trucks and 1 Code 14 truck",
+        test: async () => {
+          const data = await AppConfig.loadData('fleet.json');
+          const code10s = data.vehicles.filter(v => v.category === 'code-10');
+          const code14s = data.vehicles.filter(v => v.category === 'code-14');
+          if (code10s.length !== 4) throw new Error(`Expected 4 Code 10 trucks, got ${code10s.length}`);
+          if (code14s.length !== 1) throw new Error(`Expected 1 Code 14 truck, got ${code14s.length}`);
+        }
+      },
+      {
+        name: "Data Integrity: services.json contains Code 8, 10, 14, and School Transport",
+        test: async () => {
+          const data = await AppConfig.loadData('services.json');
+          const ids = data.services.map(s => s.id);
+          ['code-8', 'code-10', 'code-14', 'school-transport'].forEach(reqId => {
+            if (!ids.includes(reqId)) throw new Error(`Missing service: ${reqId}`);
+          });
+        }
+      },
+      {
+        name: "Data Integrity: packages.json provides 3 pricing approaches with sample rates",
+        test: async () => {
+          const data = await AppConfig.loadData('packages.json');
+          if (data.pricingApproaches.length !== 3) throw new Error("Must have 3 pricing approaches");
+          if (!data.categoryPackages['code-10']) throw new Error("Missing code-10 packages");
+        }
+      },
+      {
+        name: "FormValidator: validatePhone handles South African mobile and landline formats",
+        test: async () => {
+          if (!FormValidator.validatePhone('082 123 4567')) throw new Error("Failed valid mobile");
+          if (!FormValidator.validatePhone('021 872 0000')) throw new Error("Failed valid landline");
+          if (!FormValidator.validatePhone('+27821234567')) throw new Error("Failed valid +27 format");
+          if (FormValidator.validatePhone('12345')) throw new Error("Accepted invalid phone number");
+        }
+      },
+      {
+        name: "FormValidator: validateEmail adheres to standard email structure",
+        test: async () => {
+          if (!FormValidator.validateEmail('info@aajtransport.co.za')) throw new Error("Failed valid email");
+          if (FormValidator.validateEmail('invalid-email')) throw new Error("Accepted invalid email");
+        }
+      },
+      {
+        name: "BookingService: createBooking generates temporary reference and persists to localStorage",
+        test: async () => {
+          const testBooking = {
+            customerName: "Automated Test Learner",
+            phone: "082 999 8888",
+            email: "test@example.com",
+            category: "code-10",
+            categoryLabel: "Code 10 (Medium Truck)",
+            packageName: "12-Lesson Commercial Master Pack",
+            date: "2026-11-15",
+            timeSlot: "10:15 – 12:15"
+          };
+          const created = await BookingService.createBooking(testBooking);
+          if (!created.reference.startsWith('AAJ-BK-')) throw new Error("Reference format invalid: " + created.reference);
+          const retrieved = await BookingService.getBookingByRef(created.reference);
+          if (!retrieved) throw new Error("Failed to retrieve booking from localStorage");
+          if (retrieved.customerName !== "Automated Test Learner") throw new Error("Customer name mismatch");
+        }
+      },
+      {
+        name: "FleetService: getVehicles correctly filters by category",
+        test: async () => {
+          const cars = await FleetService.getVehicles('cars');
+          const trucks = await FleetService.getVehicles('code-10');
+          if (cars.length === 0) throw new Error("Cars filter returned 0");
+          if (trucks.length !== 4) throw new Error("Code-10 filter did not return 4 trucks");
+        }
+      },
+      {
+        name: "CustomerService: getStudentProfile returns complete simulated profile",
+        test: async () => {
+          const profile = await CustomerService.getStudentProfile();
+          if (!profile.name || !profile.metrics || !profile.upcomingLessons) {
+            throw new Error("Incomplete student profile");
+          }
+          if (profile.metrics.k53ReadinessScore !== 82) throw new Error("Readiness score mismatch");
+        }
+      },
+      {
+        name: "PaymentService: getSchoolTransportApplications provides parent requests",
+        test: async () => {
+          const apps = await PaymentService.getSchoolTransportApplications();
+          if (!Array.isArray(apps) || apps.length === 0) throw new Error("No transport applications found");
+          if (!apps[0].parentName) throw new Error("Missing parentName on application");
+        }
+      },
+      {
+        name: "Dynamic Theme Engine: applyDynamicTheme applies CSS variables to root",
+        test: async () => {
+          const applied = await AppConfig.applyDynamicTheme();
+          const primary = document.documentElement.style.getPropertyValue('--navy');
+          if (!primary || !primary.includes('#142B45')) {
+            throw new Error(`CSS variable --navy was not injected into root: ${primary}`);
+          }
+        }
+      },
+      {
+        name: "Data Integrity: navigation.json parses with menu links and brand config",
+        test: async () => {
+          const nav = await AppConfig.loadData('navigation.json');
+          if (!nav || !nav.navLinks || nav.navLinks.length === 0) {
+            throw new Error("navigation.json missing navLinks");
+          }
+          if (!nav.brand || !nav.brand.name) {
+            throw new Error("navigation.json missing brand object");
+          }
+        }
+      }
+    ];
+
+    async function runAllTests() {
+      const resultsContainer = document.getElementById('test-results-list');
+      const summaryBox = document.getElementById('test-summary');
+      resultsContainer.innerHTML = '';
+      
+      let passed = 0;
+      let failed = 0;
+
+      for (const t of tests) {
+        const item = document.createElement('div');
+        item.className = 'test-item';
+        try {
+          await t.test();
+          item.innerHTML = `<span>✓ ${t.name}</span> <span class="badge badge-pass">PASSED</span>`;
+          passed++;
+        } catch (err) {
+          item.innerHTML = `<span>✗ ${t.name} &nbsp; <small style="color:#FFCDD2;">(${err.message})</small></span> <span class="badge badge-fail">FAILED</span>`;
+          failed++;
+        }
+        resultsContainer.appendChild(item);
+      }
+
+      summaryBox.innerHTML = `
+        <strong>Test Run Complete:</strong> ${passed} Passed, ${failed} Failed out of ${tests.length} tests.<br>
+        <span style="color:${failed === 0 ? '#4CAF50' : '#FF5252'}; font-weight:bold;">
+          ${failed === 0 ? '✓ ALL FRONTEND MVP SPECIFICATIONS PASSED' : '⚠️ SOME TESTS FAILED'}
+        </span>
+      `;
+    }
+
+    document.addEventListener('DOMContentLoaded', runAllTests);
+  </script>
+</body>
+</html>

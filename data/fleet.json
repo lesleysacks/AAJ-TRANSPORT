@@ -1,0 +1,182 @@
+{
+  "fleetSummary": {
+    "notice": "Demonstration Fleet Overview. Confirmed core fleet includes 4 Code 10 commercial trucks and 1 Code 14 heavy articulated truck. Additional cars and minibuses operate in the fleet. Vehicle photographs are representative demonstration assets pending verified photoshoot.",
+    "categories": [
+      { "id": "all", "label": "All Fleet Vehicles" },
+      { "id": "code-10", "label": "Code 10 Trucks (4 Verified)" },
+      { "id": "code-14", "label": "Code 14 Trucks (1 Verified)" },
+      { "id": "cars", "label": "Code 8 Training Cars" },
+      { "id": "minibuses", "label": "Passenger Minibuses" }
+    ]
+  },
+  "vehicles": [
+    {
+      "id": "c10-01",
+      "name": "Code 10 Training Unit 1",
+      "category": "code-10",
+      "categoryLabel": "Code 10 Truck",
+      "classification": "Medium Commercial Motor Vehicle (C1)",
+      "division": "AAJ Driving Academy",
+      "verificationStatus": "Confirmed AAJ Fleet Asset (Truck 1 of 4)",
+      "isVerifiedCount": true,
+      "specs": {
+        "type": "Rigid Commercial Drop-Side Truck",
+        "transmission": "Manual Multi-Speed",
+        "braking": "Full Dual-Circuit Air Brakes with Pressure Gauge",
+        "purpose": "K53 Yard Maneuvers, Alley Docking & Road Evaluation",
+        "capacity": "Medium Duty (up to 16,000 kg GVM)"
+      },
+      "description": "Equipped with wide-angle spotter mirrors, reinforced drop-side rails, and dual instructor observation seating. Primary vehicle for Paarl K53 test preparation.",
+      "image": "assets/images/fleet-code10-truck1.svg",
+      "imageNotice": "Representative sample illustration of AAJ's verified Code 10 vehicle class.",
+      "availability": "Available for Scheduled Lessons"
+    },
+    {
+      "id": "c10-02",
+      "name": "Code 10 Training Unit 2",
+      "category": "code-10",
+      "categoryLabel": "Code 10 Truck",
+      "classification": "Medium Commercial Motor Vehicle (C1)",
+      "division": "AAJ Driving Academy",
+      "verificationStatus": "Confirmed AAJ Fleet Asset (Truck 2 of 4)",
+      "isVerifiedCount": true,
+      "specs": {
+        "type": "Rigid Commercial Flat-Deck Truck",
+        "transmission": "Manual Heavy-Duty",
+        "braking": "Air-Over-Hydraulic Assisted System",
+        "purpose": "Clutch Balance, Incline Starts & Urban Route Navigation",
+        "capacity": "Medium Duty (up to 16,000 kg GVM)"
+      },
+      "description": "Maintained specifically for incline start proficiency and Paarl arterial road training. High visibility cab layout ideal for new commercial candidates.",
+      "image": "assets/images/fleet-code10-truck2.svg",
+      "imageNotice": "Representative sample illustration of AAJ's verified Code 10 vehicle class.",
+      "availability": "Available for Scheduled Lessons"
+    },
+    {
+      "id": "c10-03",
+      "name": "Code 10 Training Unit 3",
+      "category": "code-10",
+      "categoryLabel": "Code 10 Truck",
+      "classification": "Medium Commercial Motor Vehicle (C1)",
+      "division": "AAJ Driving Academy",
+      "verificationStatus": "Confirmed AAJ Fleet Asset (Truck 3 of 4)",
+      "isVerifiedCount": true,
+      "specs": {
+        "type": "Rigid Commercial Freight Truck",
+        "transmission": "Manual Multi-Speed",
+        "braking": "Full Air Brake Circuit with Park Spring Actuator",
+        "purpose": "Precision Alley Docking & DLTC Test Day Deployment",
+        "capacity": "Medium Duty (up to 16,000 kg GVM)"
+      },
+      "description": "Calibrated to DLTC testing centre dimensions. Used extensively for final test-day candidate hire and official testing runs in the Boland region.",
+      "image": "assets/images/fleet-code10-truck3.svg",
+      "imageNotice": "Representative sample illustration of AAJ's verified Code 10 vehicle class.",
+      "availability": "Reserved for Test-Day Hire & Afternoon Slots"
+    },
+    {
+      "id": "c10-04",
+      "name": "Code 10 Training Unit 4",
+      "category": "code-10",
+      "categoryLabel": "Code 10 Truck",
+      "classification": "Medium Commercial Motor Vehicle (C1)",
+      "division": "AAJ Driving Academy",
+      "verificationStatus": "Confirmed AAJ Fleet Asset (Truck 4 of 4)",
+      "isVerifiedCount": true,
+      "specs": {
+        "type": "Rigid Commercial Cargo Body Truck",
+        "transmission": "Manual 6-Speed Synchronized",
+        "braking": "Air Assist with Exhaust Retarder",
+        "purpose": "Pre-Trip Engine Inspection, Fluid Checks & Driver Basics",
+        "capacity": "Medium Duty (up to 16,000 kg GVM)"
+      },
+      "description": "Features an easily accessible tilt-cab configuration, making it the preferred instruction unit for K53 pre-trip exterior engine inspection learning.",
+      "image": "assets/images/fleet-code10-truck4.svg",
+      "imageNotice": "Representative sample illustration of AAJ's verified Code 10 vehicle class.",
+      "availability": "Available for Scheduled Lessons"
+    },
+    {
+      "id": "c14-01",
+      "name": "Code 14 Heavy Articulated Combination",
+      "category": "code-14",
+      "categoryLabel": "Code 14 Heavy Articulated",
+      "classification": "Heavy Combination Motor Vehicle (Class EC)",
+      "division": "AAJ Driving Academy",
+      "verificationStatus": "Confirmed AAJ Fleet Asset (1 Articulated Truck in Fleet)",
+      "isVerifiedCount": true,
+      "specs": {
+        "type": "Heavy Commercial Tractor Unit + Semi-Trailer",
+        "transmission": "Heavy-Duty Multi-Range Gearbox (Hi/Lo Range)",
+        "braking": "Full Dual-Circuit S-Cam Air Brakes with Trailer Coupling",
+        "purpose": "Articulated Reverse Alley Docking, Coupling & Road Test Prep",
+        "capacity": "Over 16,000 kg GVM with Heavy Trailer"
+      },
+      "description": "The flagship of AAJ Transport's heavy vehicle academy. Complete articulated tractor-trailer combination with working fifth-wheel coupling, suzi air hoses, and full clearance lights.",
+      "image": "assets/images/fleet-code14-truck.svg",
+      "imageNotice": "Representative sample illustration of AAJ's verified Code 14 vehicle class.",
+      "availability": "Available for Scheduled Code 14 Masterclasses"
+    },
+    {
+      "id": "car-01",
+      "name": "Dual-Control Hatchback (Manual)",
+      "category": "cars",
+      "categoryLabel": "Code 8 Training Car",
+      "classification": "Light Motor Vehicle (Class B)",
+      "division": "AAJ Driving Academy",
+      "verificationStatus": "Active Fleet Vehicle (Exact quantity unconfirmed by AAJ)",
+      "isVerifiedCount": false,
+      "specs": {
+        "type": "Modern 5-Door Compact Hatchback",
+        "transmission": "5-Speed Manual (Clutch Training)",
+        "braking": "Dual-Control Instructor Footbrake & Clutch Fitted",
+        "purpose": "K53 Yard Parallel Parking, Incline Starts & Urban Driving",
+        "capacity": "Under 3,500 kg"
+      },
+      "description": "Fitted with professional dual controls allowing the instructor to intervene safely at any instant. Easy steering response, ideal for beginner clutch control.",
+      "image": "assets/images/fleet-code8-car-manual.svg",
+      "imageNotice": "Representative sample vehicle illustration.",
+      "availability": "Available Daily"
+    },
+    {
+      "id": "car-02",
+      "name": "Dual-Control Sedan (Automatic)",
+      "category": "cars",
+      "categoryLabel": "Code 8 Training Car",
+      "classification": "Light Motor Vehicle (Class B Automatic)",
+      "division": "AAJ Driving Academy",
+      "verificationStatus": "Active Fleet Vehicle (Exact quantity unconfirmed by AAJ)",
+      "isVerifiedCount": false,
+      "specs": {
+        "type": "Comfort 4-Door Sedan",
+        "transmission": "Automatic Transmission",
+        "braking": "Dual-Control Instructor Emergency Brake",
+        "purpose": "Traffic Navigation, Spatial Awareness & Automatic Licencing",
+        "capacity": "Under 3,500 kg"
+      },
+      "description": "Provides stress-free, clutchless training for learners focusing purely on road observation, mirror work, and smooth handling.",
+      "image": "assets/images/fleet-code8-car-auto.svg",
+      "imageNotice": "Representative sample vehicle illustration.",
+      "availability": "Available Daily"
+    },
+    {
+      "id": "bus-01",
+      "name": "Passenger Shuttle Minibus",
+      "category": "minibuses",
+      "categoryLabel": "Passenger Minibus",
+      "classification": "Passenger Transport Vehicle (School Transport)",
+      "division": "AAJ School Transport",
+      "verificationStatus": "Active Fleet Vehicle (Exact quantity unconfirmed by AAJ)",
+      "isVerifiedCount": false,
+      "specs": {
+        "type": "High-Roof Passenger Minibus",
+        "transmission": "Manual / Smooth Commute",
+        "braking": "ABS Assisted with Regular Fleet Inspection Certification",
+        "purpose": "Daily School Pickup & Drop-Off, Safety-First Commuting",
+        "capacity": "14–16 Passengers with Individual 3-Point Belts"
+      },
+      "description": "Dedicated school transport vehicle featuring 3-point seatbelts on all passenger seats, fire extinguisher, child-safe emergency exit, and onboard tracking.",
+      "image": "assets/images/fleet-minibus.svg",
+      "imageNotice": "Representative sample vehicle illustration.",
+      "availability": "Dedicated to Paarl & Wellington School Routes"
+    }
+  ]
+}

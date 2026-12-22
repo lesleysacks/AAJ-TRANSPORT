@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c1a2b"/>
+      <stop offset="60%" stop-color="#142B45"/>
+      <stop offset="100%" stop-color="#1f3e62"/>
+    </linearGradient>
+    <linearGradient id="paarlRockGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#303B46"/>
+      <stop offset="100%" stop-color="#142B45"/>
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#24303c"/>
+      <stop offset="100%" stop-color="#121a22"/>
+    </linearGradient>
+  </defs>
+  <!-- Night / Dawn Sky over Paarl Mountain -->
+  <rect width="1440" height="600" fill="url(#skyGrad)"/>
+  
+  <!-- Subtle Constellations / Stars -->
+  <circle cx="200" cy="80" r="1.5" fill="#C6A15B" opacity="0.6"/>
+  <circle cx="450" cy="120" r="1.2" fill="#F5F6F7" opacity="0.4"/>
+  <circle cx="820" cy="70" r="1.8" fill="#C6A15B" opacity="0.7"/>
+  <circle cx="1150" cy="110" r="1.5" fill="#F5F6F7" opacity="0.5"/>
+  <circle cx="1320" cy="60" r="1.2" fill="#C6A15B" opacity="0.6"/>
+
+  <!-- Paarl Mountain Granite Rock Silhouette (Drakenstein Valley) -->
+  <path d="M 0 420 Q 250 280 480 340 Q 680 230 920 310 Q 1180 210 1440 360 L 1440 600 L 0 600 Z" fill="#182c42" opacity="0.8"/>
+  <path d="M 0 460 Q 320 340 600 400 Q 860 300 1140 380 Q 1320 320 1440 420 L 1440 600 L 0 600 Z" fill="url(#paarlRockGrad)"/>
+
+  <!-- Vineyards & Cape Winelands Foothills -->
+  <path d="M 0 500 Q 380 440 720 480 Q 1080 430 1440 500 L 1440 600 L 0 600 Z" fill="#1b2a38"/>
+  
+  <!-- Modern Highway / Paarl Training Corridor -->
+  <polygon points="400,600 680,480 760,480 1040,600" fill="url(#roadGrad)"/>
+  <line x1="720" y1="480" x2="720" y2="600" stroke="#C6A15B" stroke-width="4" stroke-dasharray="30 20"/>
+  <line x1="680" y1="480" x2="400" y2="600" stroke="#F5F6F7" stroke-width="2" opacity="0.4"/>
+  <line x1="760" y1="480" x2="1040" y2="600" stroke="#F5F6F7" stroke-width="2" opacity="0.4"/>
+
+  <!-- Gold Horizon Glow -->
+  <ellipse cx="720" cy="480" rx="400" ry="15" fill="#C6A15B" opacity="0.12"/>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "_comment": "AAJ Transport Multi-Business Onboarding Template. Duplicate this file as business.json to customize for a new client.",
+  "theme": {
+    "primaryColor": "#142B45",
+    "primaryDark": "#0a1828",
+    "primaryLight": "#1f3e62",
+    "accentColor": "#C6A15B",
+    "accentLight": "#dfc285",
+    "accentDark": "#a8843e",
+    "backgroundColor": "#F5F6F7",
+    "surfaceColor": "#FFFFFF",
+    "textColor": "#303B46",
+    "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+  },
+  "company": {
+    "name": "Your Business Name",
+    "shortName": "BrandShort",
+    "tagline": "Your Punchy Catchphrase Here",
+    "founded": "Established Year & City",
+    "divisions": {
+      "primary": {
+        "name": "Main Division / Core Service",
+        "badge": "Primary Division",
+        "description": "Overview of your core commercial offerings or services."
+      },
+      "secondary": {
+        "name": "Secondary Division / Auxiliary Service",
+        "badge": "Secondary Division",
+        "description": "Overview of your auxiliary or customer transport/maintenance service."
+      }
+    },
+    "location": {
+      "city": "Paarl / Cape Town",
+      "region": "Cape Winelands",
+      "province": "Western Cape",
+      "country": "South Africa",
+      "addressPlaceholder": "123 Business Street, Suburb, City, Postal Code",
+      "serviceAreas": [
+        "Area 1",
+        "Area 2",
+        "Area 3",
+        "Area 4"
+      ]
+    },
+    "contact": {
+      "phonePlaceholder": "+27 (0)21 000 0000",
+      "phoneDisplay": "+27 21 000 0000",
+      "mobilePlaceholder": "+27 (0)82 000 0000",
+      "whatsapp": "+27820000000",
+      "whatsappDisplay": "WhatsApp Business Office",
+      "emailPlaceholder": "info@yourdomain.co.za",
+      "supportEmail": "support@yourdomain.co.za",
+      "hours": {
+        "weekdays": "Monday – Friday: 08:00 – 17:00",
+        "saturday": "Saturday: 08:30 – 13:00",
+        "sunday": "Sunday: Closed"
+      }
+    },
+    "disclaimer": "This is a demonstration presentation website developed for client evaluation."
+  }
+}

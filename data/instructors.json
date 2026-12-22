@@ -1,0 +1,71 @@
+{
+  "notice": "Demonstration instructor profiles representing AAJ Transport's qualified driver-training team in Paarl.",
+  "instructors": [
+    {
+      "id": "inst-01",
+      "name": "Marcus Van Der Merwe",
+      "role": "Head Commercial Instructor",
+      "experienceYears": 14,
+      "certifications": [
+        "K53 Certified Instructor (Grade A)",
+        "Code 14 (EC) Specialist",
+        "Code 10 (C1) Assessor",
+        "Advanced Defensive Driving Certification"
+      ],
+      "assignedVehicle": "Code 14 Heavy Combination & Code 10 Unit 1",
+      "bio": "Former cross-border freight driver with 14 years of commercial coaching experience. Marcus specializes in the intricacies of articulated reverse docking and heavy vehicle air brake safety.",
+      "specialties": ["Articulated Alley Docking", "Coupling & Uncoupling", "Defensive Driving"],
+      "image": "assets/images/instructor-marcus.svg",
+      "availability": "Monday – Friday (Full Day)"
+    },
+    {
+      "id": "inst-02",
+      "name": "Thabo Ndlovu",
+      "role": "Senior Heavy Vehicle Instructor",
+      "experienceYears": 11,
+      "certifications": [
+        "K53 Certified Instructor",
+        "Code 10 (C1) Commercial Specialist",
+        "PrDP Goods & Passenger Certified",
+        "First Aid Level 2"
+      ],
+      "assignedVehicle": "Code 10 Training Units 2 & 3",
+      "bio": "Thabo brings over a decade of commercial driving instruction in the Western Cape. He is renowned for his calm, methodical approach in teaching clutch control, incline pull-aways, and pre-trip inspections.",
+      "specialties": ["Code 10 Yard Tests", "Pre-Trip Engine Walk-Through", "Incline Starts"],
+      "image": "assets/images/instructor-thabo.svg",
+      "availability": "Monday – Saturday (Morning & Afternoon)"
+    },
+    {
+      "id": "inst-03",
+      "name": "Annelise Du Plessis",
+      "role": "Light Motor Vehicle (Code 8) Lead Instructor",
+      "experienceYears": 9,
+      "certifications": [
+        "K53 Certified Instructor (Grade B)",
+        "Code 8 Manual & Automatic Specialist",
+        "Youth Driver Safety Coach"
+      ],
+      "assignedVehicle": "Dual-Control Hatchback (Manual) & Sedan (Automatic)",
+      "bio": "Specializing in nervous first-time drivers and high-school scholars in Paarl. Annelise focuses on confidence building, spatial awareness, and precision parallel parking.",
+      "specialties": ["Parallel Parking", "3-Point Turns", "First-Time Test Confidence"],
+      "image": "assets/images/instructor-annelise.svg",
+      "availability": "Tuesday – Saturday"
+    },
+    {
+      "id": "inst-04",
+      "name": "Godfrey Hendricks",
+      "role": "School Transport Fleet Supervisor & Driver",
+      "experienceYears": 16,
+      "certifications": [
+        "Professional Driving Permit (PrDP - Passengers)",
+        "Child Road Safety Certification",
+        "Advanced First Aid & Evacuation"
+      ],
+      "assignedVehicle": "Passenger Shuttle Minibus",
+      "bio": "Dedicated to student safety, Godfrey manages the daily Paarl school transport schedules and drives morning and afternoon runs with an impeccable safety record.",
+      "specialties": ["Child Passenger Safety", "Paarl School Route Management", "Fleet Roadworthiness"],
+      "image": "assets/images/instructor-godfrey.svg",
+      "availability": "School Term Weekdays"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "notice": "Sample pricing structures for demonstration purposes. Actual rates are confirmed upon formal quotation or consultation with AAJ Transport.",
+  "pricingApproaches": [
+    {
+      "id": "fixed-packages",
+      "title": "Fixed Lesson Packages",
+      "description": "Cost-effective bundled lesson hours with structured curriculum progression, practice yard sessions, and optional test-day vehicle hire."
+    },
+    {
+      "id": "individual-lessons",
+      "title": "Individual Hourly Lessons",
+      "description": "Pay-as-you-go sessions ideal for targeted maneuver practice, parking touch-ups, or pre-test refresher drives."
+    },
+    {
+      "id": "custom-quotations",
+      "title": "Custom Fleet & Corporate Quotations",
+      "description": "Tailored commercial driver assessments, company fleet retraining, and bulk employee Code 10 / Code 14 certification."
+    }
+  ],
+  "categoryPackages": {
+    "code-8": [
+      {
+        "id": "c8-hourly",
+        "name": "Single Hourly Refresher",
+        "type": "individual",
+        "samplePrice": "Sample: R250 / hour",
+        "hours": 1,
+        "isPopular": false,
+        "features": [
+          "1 hour focused instruction (Manual or Auto)",
+          "Dual-control car provided",
+          "Targeted maneuver practice (Parallel / Alley Dock)",
+          "Pick-up from designated Paarl point"
+        ],
+        "badge": "Flexible"
+      },
+      {
+        "id": "c8-pkg-5",
+        "name": "5-Lesson Core Skills Pack",
+        "type": "package",
+        "samplePrice": "Sample: R1,200 package",
+        "hours": 5,
+        "isPopular": false,
+        "features": [
+          "5 hours practical driving instruction",
+          "K53 yard parking & alley docking module",
+          "Clutch control and hill start mastery",
+          "Instructor progress feedback score"
+        ],
+        "badge": "Popular for Refresher"
+      },
+      {
+        "id": "c8-pkg-10",
+        "name": "10-Lesson Complete Test Package",
+        "type": "package",
+        "samplePrice": "Sample: R2,350 package",
+        "hours": 10,
+        "isPopular": true,
+        "features": [
+          "10 hours comprehensive driving instruction",
+          "Full K53 yard routine + road test prep",
+          "Mock driving test under real exam conditions",
+          "Vehicle hire on test day (Paarl DLTC)"
+        ],
+        "badge": "Most Recommended"
+      },
+      {
+        "id": "c8-quote",
+        "name": "Custom Learner Schedule",
+        "type": "custom",
+        "samplePrice": "Request Quotation",
+        "hours": 0,
+        "isPopular": false,
+        "features": [
+          "Customized hours based on diagnostic assessment",
+          "Home pickup within Paarl/Wellington corridor",
+          "Intensive weekend or holiday bootcamps",
+          "Tailored payment milestones"
+        ],
+        "badge": "Bespoke"
+      }
+    ],
+    "code-10": [
+      {
+        "id": "c10-hourly",
+        "name": "Single Commercial Truck Hour",
+        "type": "individual",
+        "samplePrice": "Sample: R380 / hour",
+        "hours": 1,
+        "isPopular": false,
+        "features": [
+          "1 hour heavy-vehicle training on our Code 10 trucks",
+          "Air brake operation & pre-trip inspection",
+          "Yard docking or arterial road practice",
+          "Paarl depot departure"
+        ],
+        "badge": "Hourly"
+      },
+      {
+        "id": "c10-pkg-6",
+        "name": "6-Lesson Commercial Yard Essentials",
+        "type": "package",
+        "samplePrice": "Sample: R2,200 package",
+        "hours": 6,
+        "isPopular": false,
+        "features": [
+          "6 hours practical truck driving",
+          "Intensive K53 heavy vehicle yard test drills",
+          "Reverse alley dock & straight reverse mastery",
+          "Incline pull-away with commercial load simulation"
+        ],
+        "badge": "Yard Focus"
+      },
+      {
+        "id": "c10-pkg-12",
+        "name": "12-Lesson Commercial Master Pack",
+        "type": "package",
+        "samplePrice": "Sample: R4,300 package",
+        "hours": 12,
+        "isPopular": true,
+        "features": [
+          "12 hours complete commercial truck instruction",
+          "Full yard, pre-trip, and open-road curriculum",
+          "Code 10 truck hire on test day with fuel included",
+          "Pre-test warm-up drive with instructor escort"
+        ],
+        "badge": "Best Career Value"
+      },
+      {
+        "id": "c10-quote",
+        "name": "Corporate Logistics Driver Training",
+        "type": "custom",
+        "samplePrice": "Request Quotation",
+        "hours": 0,
+        "isPopular": false,
+        "features": [
+          "Batch driver training for companies & fleets",
+          "Fuel-efficiency & defensive driving modules",
+          "Flexible on-site corporate scheduling",
+          "Formal assessment reports for employers"
+        ],
+        "badge": "Corporate"
+      }
+    ],
+    "code-14": [
+      {
+        "id": "c14-hourly",
+        "name": "Single Heavy Articulated Hour",
+        "type": "individual",
+        "samplePrice": "Sample: R550 / hour",
+        "hours": 1,
+        "isPopular": false,
+        "features": [
+          "1 hour articulated combination instruction",
+          "5th wheel coupling / uncoupling practice",
+          "Reverse alley docking counter-steering practice",
+          "Certified Code 14 Master Instructor guidance"
+        ],
+        "badge": "Hourly"
+      },
+      {
+        "id": "c14-pkg-8",
+        "name": "8-Lesson Articulated Core Pack",
+        "type": "package",
+        "samplePrice": "Sample: R4,200 package",
+        "hours": 8,
+        "isPopular": false,
+        "features": [
+          "8 hours on actual heavy articulated combination",
+          "Trailer pivot point mastery & mirror blind spots",
+          "Full K53 heavy vehicle yard routine",
+          "Air brake maintenance & emergency stop procedures"
+        ],
+        "badge": "Articulated Focus"
+      },
+      {
+        "id": "c14-pkg-15",
+        "name": "Full Code 14 Articulated Certification",
+        "type": "package",
+        "samplePrice": "Sample: R7,400 package",
+        "hours": 15,
+        "isPopular": true,
+        "features": [
+          "15 hours complete heavy combination curriculum",
+          "Full yard, road, coupling, and mountain grade prep",
+          "Heavy tractor-trailer rental for DLTC test day",
+          "Instructor escort and pre-exam trial run"
+        ],
+        "badge": "Elite Qualification"
+      },
+      {
+        "id": "c14-quote",
+        "name": "Freight & Agricultural Fleet Contract",
+        "type": "custom",
+        "samplePrice": "Request Quotation",
+        "hours": 0,
+        "isPopular": false,
+        "features": [
+          "Group training for wine estate & freight operators",
+          "Harvest season driver upskilling",
+          "Hazardous chemicals & goods driver orientation",
+          "Custom invoicing & corporate SLA agreements"
+        ],
+        "badge": "Fleet Contract"
+      }
+    ]
+  }
+}

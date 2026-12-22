@@ -1,0 +1,102 @@
+{
+  "brand": {
+    "logo": "assets/images/logo.svg",
+    "name": "AAJ TRANSPORT",
+    "tagline": "Learn. Drive. Move Forward.",
+    "homeUrl": "index.html"
+  },
+  "topBanner": {
+    "badge": "DEMO MODE",
+    "text": "AAJ Transport Client MVP Presentation • Paarl, Western Cape",
+    "ctaText": "Open Management Dashboard Demo →",
+    "ctaUrl": "dashboard/index.html"
+  },
+  "navLinks": [
+    {
+      "id": "home",
+      "label": "Home",
+      "url": "index.html"
+    },
+    {
+      "id": "driving-academy",
+      "label": "Driving Academy",
+      "url": "pages/driving-academy.html",
+      "dropdown": [
+        {
+          "label": "Academy Overview",
+          "url": "pages/driving-academy.html",
+          "description": "K53 Training Methodology & Paarl Grounds"
+        },
+        {
+          "label": "Code 8 Training",
+          "url": "pages/code-8.html",
+          "description": "Light Motor Vehicles (Manual & Automatic)"
+        },
+        {
+          "label": "Code 10 Training",
+          "url": "pages/code-10.html",
+          "description": "Medium Trucks (4 Confirmed Fleet Units)"
+        },
+        {
+          "label": "Code 14 Training",
+          "url": "pages/code-14.html",
+          "description": "Heavy Articulated Truck & Semi-Trailer"
+        },
+        {
+          "label": "Lesson Packages & Rates",
+          "url": "pages/lesson-packages.html",
+          "description": "Fixed Bundles & Custom Quotes"
+        }
+      ]
+    },
+    {
+      "id": "school-transport",
+      "label": "School Transport",
+      "url": "pages/school-transport.html"
+    },
+    {
+      "id": "fleet",
+      "label": "Our Fleet",
+      "url": "pages/fleet.html"
+    },
+    {
+      "id": "instructors",
+      "label": "Instructors",
+      "url": "pages/instructors.html"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "url": "pages/about.html"
+    },
+    {
+      "id": "faq",
+      "label": "FAQ",
+      "url": "pages/faq.html"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "url": "pages/contact.html"
+    }
+  ],
+  "actions": [
+    {
+      "id": "portal",
+      "label": "Portal Preview",
+      "url": "portal/index.html",
+      "type": "demo-pill"
+    },
+    {
+      "id": "book",
+      "label": "BOOK A LESSON",
+      "url": "pages/book-a-lesson.html",
+      "type": "primary-button"
+    }
+  ],
+  "drawerQuickContacts": {
+    "whatsappText": "WhatsApp Office (Demo)",
+    "phoneText": "Call Paarl Office",
+    "dashboardText": "Management Dashboard Demo"
+  }
+}
